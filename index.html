@@ -471,6 +471,21 @@
   .tw{padding:12px 22px;border-radius:999px;border:1px solid rgba(236,167,249,.28);background:rgba(28,24,40,.7);font-size:15px;font-weight:600;color:#D9D4E6;white-space:nowrap}
   .tw.hi{border-color:transparent;background:linear-gradient(135deg,var(--violet-hi),var(--violet-lo));color:#fff;box-shadow:0 0 22px rgba(156,36,252,.35)}
   @media (max-width:560px){.tag-wall{padding:42px 0}.tw{padding:9px 15px;font-size:13.5px;white-space:normal}}
+
+  .about-links{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px}
+  .about-links .btn-ghost{padding:14px 24px;font-size:13px;white-space:nowrap;gap:10px}
+  .meta-note{margin-top:10px;font-size:12px;color:var(--text-2)}
+  @media (max-width:560px){.about-links .btn-ghost{flex:1 1 100%;justify-content:center}}
+
+  .guarantee + .guarantee{margin-top:16px}
+  .g-hl{padding:0 10px;border-radius:8px;background:linear-gradient(135deg,var(--violet-hi),var(--violet-lo));color:#fff}
+
+  /* «Остались вопросы?» */
+  .ask{text-align:center;background:var(--bg-deep);border-top:1px solid rgba(180,100,250,.14);border-bottom:1px solid rgba(180,100,250,.14)}
+  .ask-hl{display:inline-block;padding:0 .25em;border-radius:12px;background:linear-gradient(135deg,var(--violet-hi),var(--violet-lo));color:#fff}
+  .ask-txt{margin:20px auto 0;max-width:560px;font-size:18px;color:var(--text-2)}
+  .ask-btn{margin-top:30px;gap:12px}
+  @media (max-width:560px){.ask-btn{width:100%;justify-content:center}}
 </style>
 <body>
 
@@ -817,6 +832,11 @@
         <div class="card num"><b class="acc">14</b><span>бизнес-форумов как продюсер и стратег</span></div>
         <div class="card num"><b class="acc">MBA</b><span>Wales University</span></div>
       </div>
+      <div class="about-links">
+        <a class="btn-ghost" href="https://t.me/sofiproducer" target="_blank" rel="noopener">Телеграм-канал <span class="arr">→</span></a>
+        <a class="btn-ghost" href="https://www.instagram.com/sofi_busurina/" target="_blank" rel="noopener">Instagram* <span class="arr">→</span></a>
+      </div>
+      <p class="meta-note">* Instagram принадлежит компании Meta, признанной экстремистской и запрещённой на территории РФ.</p>
     </div>
   </div>
 </section>
@@ -935,6 +955,7 @@
           <li>«Мозг» управляющего и шаблоны агентов</li>
           <li>Анкета знакомства и шаблон вашего голоса</li>
           <li>Протокол безопасности и <span class="nw">чек-лист</span> «Всё работает»</li>
+          <li class="guar-li"><b>Возврат денег в течение 14 дней</b></li>
         </ul>
         <a class="btn" href="#oplata-1">Купить <span class="arr">→</span></a>
       </div>
@@ -969,6 +990,14 @@
           <li class="guar-li"><b>Настрою бесплатно, пока не заработает</b></li>
         </ul>
         <a class="btn" href="#oplata-3">Купить <span class="arr">→</span></a>
+      </div>
+    </div>
+
+    <div class="card guarantee">
+      <div class="g-seal">14 дней</div>
+      <div>
+        <h3>Гарантия возврата <span class="g-hl">14 дней</span></h3>
+        <p>На Базовый курс. Посмотрите уроки, поставьте первого агента. Если в течение 14 дней поймёте, что курс вам не подходит, верну деньги целиком, без лишних вопросов.</p>
       </div>
     </div>
 
@@ -1015,6 +1044,18 @@
       <details class="card"><summary>Можно встретиться лично?</summary>
         <p>Да, если вы в Санкт-Петербурге: два часа в пакете «Агент за 2 часа» можно провести у вас.</p></details>
     </div>
+  </div>
+</section>
+
+<!-- ===== 12б. Остались вопросы ===== -->
+<section class="ask">
+  <div class="wrap">
+    <h2 class="h2">Остались <span class="ask-hl">вопросы?</span></h2>
+    <p class="ask-txt">Напишите мне в Телеграм: отвечу лично и подскажу, какой пакет подойдёт именно вам.</p>
+    <a class="btn ask-btn" href="https://t.me/sofi_busurina" target="_blank" rel="noopener">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg>
+      Написать в Телеграм
+    </a>
   </div>
 </section>
 
