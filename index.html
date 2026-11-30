@@ -486,6 +486,15 @@
   .ask-txt{margin:20px auto 0;max-width:560px;font-size:18px;color:var(--text-2)}
   .ask-btn{margin-top:30px;gap:12px}
   @media (max-width:560px){.ask-btn{width:100%;justify-content:center}}
+
+  .ask-ava{display:block;width:112px;height:112px;margin:0 auto 22px;border-radius:50%;object-fit:cover;border:3px solid var(--violet-hi);box-shadow:0 0 34px rgba(156,36,252,.45)}
+  .ask-nick{display:block;margin-top:14px;font-size:15px;font-weight:600;color:var(--violet-light);text-decoration:none}
+  .ask-nick:hover{color:#fff}
+
+  .today-title.month{margin-top:26px;padding-top:22px;border-top:1px solid rgba(255,255,255,.08)}
+  .month-stats{margin-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:16px 22px}
+  .month-stats b{display:block;font-size:30px;font-weight:900;line-height:1}
+  .month-stats span{display:block;margin-top:6px;font-size:14px;color:var(--text-2)}
 </style>
 <body>
 
@@ -604,9 +613,9 @@
   <div class="wrap story-grid">
     <div>
       <div class="kicker">Моя история</div>
-      <h2 class="h2"><span class="acc">Команда меньше <span class="nw">в 4 раза,</span></span> а работы не меньше</h2>
+      <h2 class="h2"><span class="acc">Команда меньше <span class="nw">в 4 раза,</span></span> а задач <span class="nw">в 4 раза</span> больше</h2>
       <p class="txt">Я продюсер самой крупной академии переговоров в России. Один запуск курса означает сотни писем, постов, отчётов и созвонов.</p>
-      <p class="txt">В этом году команду пришлось сократить в 4 раза. Нанимать заново я не стала: <b>собрала команду из <span class="nw">ИИ-агентов</span></b>. Теперь я пишу задачу одной фразой и получаю готовое.</p>
+      <p class="txt">В этом году я сократила команду в 4 раза и <b>экономлю до 700 000 ₽ в месяц</b>. Нанимать заново не стала: собрала команду из <span class="nw">ИИ-агентов</span>. Задач теперь делаем в 4 раза больше, а я пишу задачу одной фразой и получаю готовое.</p>
     </div>
     <div class="card today">
       <div class="today-title">Что агенты делают за меня каждый день</div>
@@ -617,6 +626,13 @@
         <li>Слушают записи созвонов и раскладывают задачи по доске</li>
         <li>Считают цифры запуска: заявки, оплаты, конверсии</li>
       </ul>
+      <div class="today-title month">Ноябрь в цифрах</div>
+      <div class="month-stats">
+        <div><b class="acc">130+</b><span>писем и сообщений в бот</span></div>
+        <div><b class="acc">50+</b><span>баннеров в едином стиле</span></div>
+        <div><b class="acc">90</b><span>сводок по продажам и задачам</span></div>
+        <div><b class="acc">1 200</b><span>поручений за 95 часов работы</span></div>
+      </div>
     </div>
   </div>
 </section>
@@ -988,7 +1004,7 @@
           <li>Подключение к CRM, отчёты утром и вечером в Телеграм</li>
           <li>30 дней поддержки в Телеграме</li>
           <li>Базовый курс в подарок, доступ к урокам 90 дней</li>
-          <li class="guar-li"><b>Настрою бесплатно, пока не заработает</b></li>
+          <li class="guar-li"><b>Заработает, или донастрою бесплатно</b></li>
         </ul>
         <a class="btn" href="#oplata-3">Купить <span class="arr">→</span></a>
       </div>
@@ -1005,8 +1021,8 @@
     <div class="card guarantee">
       <div class="g-seal">Гарантия</div>
       <div>
-        <h3>Настраиваю бесплатно, пока не заработает</h3>
-        <p>В начале пакета «под ключ» записываем, какие задачи берут на себя агенты. Если какая-то из них не работает так, как договорились, я донастраиваю агентов бесплатно столько, сколько нужно.</p>
+        <h3>Заработает, или донастрою бесплатно</h3>
+        <p>Перед стартом пакета «под ключ» вместе составляем список задач для агентов. Если какая-то задача не выполняется так, как договорились, донастраиваю бесплатно, сколько бы времени это ни заняло.</p>
       </div>
     </div>
 
@@ -1051,12 +1067,14 @@
 <!-- ===== 12б. Остались вопросы ===== -->
 <section class="ask">
   <div class="wrap">
+    <img class="ask-ava" src="assets/tg-avatar.jpg" alt="София Бусурина" width="112" height="112" loading="lazy">
     <h2 class="h2">Остались <span class="ask-hl">вопросы?</span></h2>
     <p class="ask-txt">Напишите мне в Телеграм: отвечу лично и подскажу, какой пакет подойдёт именно вам.</p>
     <a class="btn ask-btn" href="https://t.me/sofi_busurina" target="_blank" rel="noopener">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg>
       Написать в Телеграм
     </a>
+    <a class="ask-nick" href="https://t.me/sofi_busurina" target="_blank" rel="noopener">@sofi_busurina</a>
   </div>
 </section>
 
