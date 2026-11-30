@@ -126,6 +126,7 @@
     background:repeating-linear-gradient(135deg,rgba(156,36,252,.06) 0 14px,transparent 14px 28px)}
 
   /* ---------- обо мне ---------- */
+  body.sb-sending .t-form-success-popup,body.sb-sending .t-form-success-popup__overlay{display:none!important}
   .about-grid{display:grid;grid-template-columns:420px minmax(0,1fr);gap:64px;align-items:center}
   @media (min-width:981px) and (max-width:1199px){.about-grid{grid-template-columns:330px minmax(0,1fr);gap:40px}.nums{gap:12px}.num{padding:18px 16px}}
   .about-photo{position:relative;border-radius:26px;overflow:hidden;border:1px solid var(--card-line);
@@ -1277,18 +1278,22 @@
     var ci = [].slice.call(document.querySelectorAll('input[name="contact"]')).filter(function (i) { return !i.closest('#form'); })[0];
     var tf = ci && ci.closest('form');
     if (!tf) { msg.textContent = 'Напишите мне в Телеграм: @sofi_busurina'; return; }
-    tf.querySelector('[name="Name"]').value = f.name.value.trim();
+    var nm = f.name.value.trim(), safe = nm.replace(/[^A-Za-zА-Яа-яЁё\s\-]/g, ' ').replace(/\s+/g, ' ').trim() || 'Без имени';
+    tf.querySelector('[name="Name"]').value = safe;
     ci.value = f.contact.value.trim();
-    var tm = tf.querySelector('[name="message"]'); if (tm) tm.value = f.task.value.trim();
+    var tm = tf.querySelector('[name="message"]'); if (tm) tm.value = (safe !== nm ? 'Имя: ' + nm + '. ' : '') + f.task.value.trim();
+    document.body.classList.add('sb-sending');
     var btn = f.querySelector('button'); btn.disabled = true;
     msg.textContent = 'Отправляю…';
     tf.querySelector('[type="submit"]').click();
     var t0 = Date.now(), iv = setInterval(function () {
-      var ok = tf.querySelector('.js-successbox'), err = tf.querySelector('.js-errorbox-all');
-      if (ok && getComputedStyle(ok).display !== 'none') {
+      var ok = tf.querySelector('.js-successbox'), err = tf.querySelector('.js-errorbox-all'), pop = document.querySelector('.t-form-success-popup.t-popup_show');
+      if (pop || (ok && getComputedStyle(ok).display !== 'none')) {
+        if (pop) { var x = pop.querySelector('.t-form-success-popup__close, button'); if (x) x.click(); }
+        setTimeout(function () { document.body.classList.remove('sb-sending'); }, 800);
         clearInterval(iv); msg.textContent = 'Спасибо! Заявка у меня, напишу вам в ближайшее время.'; f.reset(); btn.disabled = false;
       } else if ((err && getComputedStyle(err).display !== 'none') || Date.now() - t0 > 15000) {
-        clearInterval(iv); btn.disabled = false;
+        clearInterval(iv); btn.disabled = false; document.body.classList.remove('sb-sending');
         msg.textContent = 'Не получилось отправить. Напишите мне в Телеграм: @sofi_busurina';
       }
     }, 300);
