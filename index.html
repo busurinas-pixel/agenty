@@ -509,6 +509,13 @@
   .sec-head{display:grid;grid-template-columns:1fr 260px;gap:40px;align-items:center}
   .sec-photo{width:260px;height:300px;object-fit:cover;object-position:top;border-radius:22px;border:1px solid rgba(236,167,249,.35);box-shadow:0 0 40px rgba(156,36,252,.35)}
   @media (max-width:760px){.sec-head{grid-template-columns:1fr}.sec-photo{width:100%;height:260px;margin-top:6px}}
+
+  .story-h{font-size:clamp(28px,3.2vw,42px);line-height:1.12}
+
+  .tg-mock{padding:26px;border-radius:18px;background:linear-gradient(160deg,#1E1830,#120F1E);border:1px solid var(--card-line);display:grid;gap:12px;box-shadow:0 0 40px rgba(156,36,252,.2)}
+  .tg-head{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--violet-light)}
+  .tg-dot{width:10px;height:10px;border-radius:50%;background:var(--violet-hi);box-shadow:0 0 12px var(--violet-hi)}
+  .tg-msg{justify-self:start;padding:12px 18px;border-radius:16px 16px 16px 4px;background:rgba(156,36,252,.16);border:1px solid rgba(236,167,249,.22);font-size:15px;color:#F1EEF7}
 </style>
 <body>
 
@@ -629,9 +636,9 @@
   <div class="wrap story-grid">
     <div>
       <div class="kicker">Моя история</div>
-      <h2 class="h2"><span class="acc">Команда меньше <span class="nw">в 4 раза,</span></span> а задач <span class="nw">в 4 раза</span> больше</h2>
+      <h2 class="h2 story-h">Я <span class="acc">сократила команду <span class="nw">в 4 раза,</span></span> сэкономила до <span class="nw">700 000 ₽</span> в месяц, а задач стала делать <span class="acc nw">в 4 раза больше</span></h2>
       <p class="txt">Я продюсер самой крупной академии переговоров в России. Один запуск курса означает сотни писем, постов, отчётов и созвонов.</p>
-      <p class="txt">В этом году я <b>сократила команду в 4 раза, сэкономила до 700 000 ₽ в месяц, а задач стала делать в 4 раза больше</b>. Нанимать заново не стала: собрала команду из <span class="nw">ИИ-агентов</span>. Теперь я пишу задачу одной фразой и получаю готовое.</p>
+      <p class="txt">В этом году людей в команде стало в 4 раза меньше. Нанимать заново я не стала: <b>собрала команду из <span class="nw">ИИ-агентов</span></b>. Теперь я пишу задачу одной фразой и получаю готовое.</p>
     </div>
     <div class="card today">
       <div class="today-title">Что агенты делают за меня каждый день</div>
@@ -688,6 +695,31 @@
     <h2 class="h2"><span class="acc">Другие</span> кейсы</h2>
     <p class="lead">Реальные задачи, которые сделали агенты. Работу команды на недели они делают за дни.</p>
     <div class="kcases">
+
+      <div class="card kcase">
+        <div>
+          <div class="kc-tag">Отдел продаж онлайн-школы</div>
+          <h3>ИИ-РОП в онлайн-школе</h3>
+          <p>Каждое утро агент разбирает работу отдела продаж вместо руководителя.</p>
+          <ul>
+            <li>В 9:00 присылает в Телеграм сводку: заявки, оплаты и билеты за вчера из amoCRM и ГетКурса</li>
+            <li>Показывает по каждому менеджеру, сколько сделок он обработал и где они зависли</li>
+            <li>Находит неоплаченные заказы и готовит списки: кому написать сейчас, а кому позже</li>
+            <li>Во время распродажи сверяет заявки в CRM и напоминания клиентам</li>
+          </ul>
+          <div class="kc-res">Утренний отчёт: <b>было 2 часа каждое утро, стало 5 минут</b></div>
+        </div>
+        <div class="kc-img">
+          <div class="tg-mock">
+            <div class="tg-head"><span class="tg-dot"></span>Сводка отдела продаж · 9:00</div>
+            <div class="tg-msg">Заявки и оплаты за вчера</div>
+            <div class="tg-msg">Работа каждого менеджера</div>
+            <div class="tg-msg">Зависшие сделки</div>
+            <div class="tg-msg">Неоплаты: кому написать сегодня</div>
+            <div class="tg-msg">Продажи по ГетКурсу</div>
+          </div>
+        </div>
+      </div>
 
       <div class="card kcase">
         <div>
