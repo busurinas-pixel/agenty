@@ -516,6 +516,39 @@
   .tg-head{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--violet-light)}
   .tg-dot{width:10px;height:10px;border-radius:50%;background:var(--violet-hi);box-shadow:0 0 12px var(--violet-hi)}
   .tg-msg{justify-self:start;padding:12px 18px;border-radius:16px 16px 16px 4px;background:rgba(156,36,252,.16);border:1px solid rgba(236,167,249,.22);font-size:15px;color:#F1EEF7}
+
+  #kak .sec-head{grid-template-columns:260px 1fr}
+  #kak .sec-photo{order:-1}
+  @media (max-width:760px){#kak .sec-head{grid-template-columns:1fr}#kak .sec-photo{order:0}}
+
+  #plusy .sec-head{grid-template-columns:1fr 150px}
+  #plusy .sec-photo{width:150px;height:170px;object-position:center 20%}
+  @media (max-width:760px){#plusy .sec-head{grid-template-columns:1fr}#plusy .sec-photo{display:none}}
+
+  /* «Три пути» на один экран, гарантии отдельным блоком */
+  .g-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .g-grid .guarantee{margin-top:0}
+  .g-grid .guarantee + .guarantee{margin-top:0}
+  .assure .sub-cost{margin-top:20px}
+  @media (min-width:981px){
+    #pakety{padding:44px 0 36px}
+    #pakety .h2{font-size:clamp(30px,3.3vw,46px)}
+    #pakety .lead{margin-top:10px;max-width:none}
+    #pakety .pack .btn{padding-top:14px;padding-bottom:14px}
+    #pakety .packs{margin-top:30px;gap:20px}
+    #pakety .pack{padding:26px 24px 24px}
+    #pakety .pack h3{font-size:22px}
+    #pakety .pack .short{min-height:0;font-size:14.5px}
+    #pakety .pack .price{margin-top:14px;font-size:38px}
+    #pakety .pack ul{margin:16px 0 20px;gap:8px;font-size:14.5px;line-height:1.4}
+    #pakety .pack li::before{top:6px}
+    .assure{padding:28px 0 56px}
+    .g-grid .guarantee{padding:24px 26px;gap:22px}
+    .g-grid .g-seal{width:88px;height:88px;font-size:11px;letter-spacing:.08em}
+    .g-grid .guarantee h3{font-size:20px}
+    .g-grid .guarantee p{font-size:15px}
+  }
+  @media (max-width:980px){.g-grid{grid-template-columns:1fr}.g-grid .guarantee + .guarantee{margin-top:0}}
 </style>
 <body>
 
@@ -698,31 +731,6 @@
 
       <div class="card kcase">
         <div>
-          <div class="kc-tag">Отдел продаж онлайн-школы</div>
-          <h3>ИИ-РОП в онлайн-школе</h3>
-          <p>Каждое утро агент разбирает работу отдела продаж вместо руководителя.</p>
-          <ul>
-            <li>В 9:00 присылает в Телеграм сводку: заявки, оплаты и билеты за вчера из amoCRM и ГетКурса</li>
-            <li>Показывает по каждому менеджеру, сколько сделок он обработал и где они зависли</li>
-            <li>Находит неоплаченные заказы и готовит списки: кому написать сейчас, а кому позже</li>
-            <li>Во время распродажи сверяет заявки в CRM и напоминания клиентам</li>
-          </ul>
-          <div class="kc-res">Утренний отчёт: <b>было 2 часа каждое утро, стало 5 минут</b></div>
-        </div>
-        <div class="kc-img">
-          <div class="tg-mock">
-            <div class="tg-head"><span class="tg-dot"></span>Сводка отдела продаж · 9:00</div>
-            <div class="tg-msg">Заявки и оплаты за вчера</div>
-            <div class="tg-msg">Работа каждого менеджера</div>
-            <div class="tg-msg">Зависшие сделки</div>
-            <div class="tg-msg">Неоплаты: кому написать сегодня</div>
-            <div class="tg-msg">Продажи по ГетКурсу</div>
-          </div>
-        </div>
-      </div>
-
-      <div class="card kcase">
-        <div>
           <div class="kc-tag">Академия переговоров</div>
           <h3>Демо-неделя курса «Мастер переговоров»</h3>
           <p>Неделя бесплатного доступа к курсу, чтобы человек попробовал и купил.</p>
@@ -823,6 +831,31 @@
         </div>
       </div>
 
+
+      <div class="card kcase">
+        <div>
+          <div class="kc-tag">Отдел продаж онлайн-школы</div>
+          <h3>ИИ-РОП в онлайн-школе</h3>
+          <p>Каждое утро агент разбирает работу отдела продаж вместо руководителя.</p>
+          <ul>
+            <li>В 9:00 присылает в Телеграм сводку: заявки, оплаты и билеты за вчера из amoCRM и ГетКурса</li>
+            <li>Показывает по каждому менеджеру, сколько сделок он обработал и где они зависли</li>
+            <li>Находит неоплаченные заказы и готовит списки: кому написать сейчас, а кому позже</li>
+            <li>Во время распродажи сверяет заявки в CRM и напоминания клиентам</li>
+          </ul>
+          <div class="kc-res">Утренний отчёт: <b>было 2 часа каждое утро, стало 5 минут</b></div>
+        </div>
+        <div class="kc-img">
+          <div class="tg-mock">
+            <div class="tg-head"><span class="tg-dot"></span>Сводка отдела продаж · 9:00</div>
+            <div class="tg-msg">Заявки и оплаты за вчера</div>
+            <div class="tg-msg">Работа каждого менеджера</div>
+            <div class="tg-msg">Зависшие сделки</div>
+            <div class="tg-msg">Неоплаты: кому написать сегодня</div>
+            <div class="tg-msg">Продажи по ГетКурсу</div>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -919,12 +952,6 @@
       <div class="card stat"><b class="acc">24/7</b><span>без больничных, отпусков и выгорания</span></div>
       <div class="card stat"><b class="acc">IQ 130+</b><span>у лучших нейросетей по тестам: умнее 98% людей</span></div>
     </div>
-    <div class="skills-title">Агенты закрывают</div>
-    <div class="skills">
-      <span>Стратегия</span><span>Креатив</span><span>Цифры</span><span>Дизайн</span><span>Копирайтинг</span>
-      <span>Программирование</span><span>Управление</span><span>Тайм-менеджмент</span><span>Отчётность</span><span>SMM</span>
-      <span class="more">и многое другое</span>
-    </div>
     <p class="disclaimer">Это мой пример, а не гарантия такой же экономии у каждого. Подписки на программу-ассистента и нейросеть оплачиваются отдельно.</p>
     <div class="center-act">
       <a class="btn" href="#pakety">Выбрать пакет <span class="arr">→</span></a>
@@ -972,33 +999,6 @@
           <li>Ответы на заявки</li>
           <li>Договоры и КП по вашим шаблонам</li>
           <li>Задачи после созвона сразу на доске</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== 9. Кому подойдёт ===== -->
-<section class="what fit">
-  <div class="wrap">
-    <div class="kicker">Честно</div>
-    <h2 class="h2"><span class="acc">Кому подойдёт,</span> а кому нет</h2>
-    <div class="compare">
-      <div class="card col bright">
-        <div class="col-title">Подойдёт</div>
-        <ul>
-          <li>Работы больше, чем людей, а нанимать долго и дорого</li>
-          <li>Слишком многое держится лично на вас</li>
-          <li>Вы готовы первые 1–2 недели доучивать агента, как нового сотрудника</li>
-          <li>Есть компьютер и ≈ 4 000 ₽ в месяц на подписки</li>
-        </ul>
-      </div>
-      <div class="card col muted">
-        <div class="col-title">Не подойдёт</div>
-        <ul>
-          <li>Ждёте волшебную кнопку без единой задачи</li>
-          <li>Данные компании нельзя передавать облачной нейросети</li>
-          <li>Хотите просто посмотреть на нейросети из интереса</li>
         </ul>
       </div>
     </div>
@@ -1106,6 +1106,13 @@
       </div>
     </div>
 
+  </div>
+</section>
+
+<!-- ===== 11б. Гарантии и подписки ===== -->
+<section class="assure" id="garantii">
+  <div class="wrap">
+    <div class="g-grid">
     <div class="card guarantee">
       <div class="g-seal">14 дней</div>
       <div>
@@ -1122,6 +1129,7 @@
       </div>
     </div>
 
+    </div>
     <div class="card note sub-cost">
       <b>Ставлю то, с чем работаю сама:</b> проверенную мною систему агентов. Её работа стоит ежемесячно:
       <div class="cost-row">
@@ -1130,6 +1138,33 @@
         <div class="cost"><b class="acc">от $20</b><span>в месяц, платная подписка на любую нейросеть: Claude, ChatGPT или другую</span></div>
       </div>
       <p class="cost-note">Подписки вы оплачиваете сервисам сами, в стоимость пакетов они не входят.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 9. Кому подойдёт ===== -->
+<section class="what fit">
+  <div class="wrap">
+    <div class="kicker">Честно</div>
+    <h2 class="h2"><span class="acc">Кому подойдёт,</span> а кому нет</h2>
+    <div class="compare">
+      <div class="card col bright">
+        <div class="col-title">Подойдёт</div>
+        <ul>
+          <li>Работы больше, чем людей, а нанимать долго и дорого</li>
+          <li>Слишком многое держится лично на вас</li>
+          <li>Вы готовы первые 1–2 недели доучивать агента, как нового сотрудника</li>
+          <li>Есть компьютер и ≈ 4 000 ₽ в месяц на подписки</li>
+        </ul>
+      </div>
+      <div class="card col muted">
+        <div class="col-title">Не подойдёт</div>
+        <ul>
+          <li>Ждёте волшебную кнопку без единой задачи</li>
+          <li>Данные компании нельзя передавать облачной нейросети</li>
+          <li>Хотите просто посмотреть на нейросети из интереса</li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
