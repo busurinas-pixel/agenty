@@ -446,6 +446,23 @@
     .kcase{grid-template-columns:1fr;gap:24px;padding:24px}
     .kcase:nth-child(even) .kc-img{order:0}
   }
+
+  /* первый экран целиком в окне (30.11.2026) */
+  @media (min-width:981px){
+    .hero{height:calc(100svh - 74px);min-height:560px;max-height:1000px}
+    .hero .logo{display:none}
+    .hero > .wrap{padding-top:clamp(12px,2.5svh,32px);padding-bottom:70px}
+    .hero-col{max-width:720px}
+    .hero .chips span{padding:7px 13px;font-size:13px}
+    .hero .actions .btn,.hero .actions .btn-ghost{padding-top:16px;padding-bottom:16px}
+    .hero .kicker{margin-top:0}
+    .hero h1{font-size:clamp(38px,min(4.3vw,7.4svh),66px);max-width:640px}
+    .hero .sub{margin-top:clamp(14px,2.4svh,26px);font-size:clamp(17px,2.3svh,20px)}
+    .hero .chips{margin-top:clamp(12px,2.2svh,24px)}
+    .hero .actions{margin-top:clamp(16px,3svh,34px)}
+    .hero .photo{height:calc(100% - 8px);max-height:none;right:max(0px,calc((100vw - var(--wrap))/2 - 40px))}
+    .hero .glow{top:0;height:100%}
+  }
 </style>
 <body>
 
@@ -489,7 +506,7 @@
   </div>
   <div class="ribbon"><div class="wrap">
     <span>Без программирования</span><span class="dot"></span>
-    <span>Пишут вашим голосом</span><span class="dot"></span>
+    <span>2 недели бесплатно</span><span class="dot"></span>
     <span>Windows и Mac</span>
   </div></div>
 </section>
