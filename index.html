@@ -1,7 +1,7 @@
 <!doctype html>
 <!--
   Личный сайт Софии Бусуриной: продажа настройки ИИ-агентов.
-  Черновик от 18.11.2026. Стиль: ../../Фирменный-стиль/ФИРМЕННЫЙ-СТИЛЬ.md (фиолетовый вариант A).
+  Черновик от 18.11.2026, переделан 30.11.2026 (кейсы, три уровня, цены 7 500 / 20 000 / 70 000). Стиль: ../../Фирменный-стиль/ФИРМЕННЫЙ-СТИЛЬ.md (фиолетовый вариант A).
   Что ещё нужно подставить — поиск по слову «ПОДСТАВИТЬ».
 -->
 <html lang="ru">
@@ -10,7 +10,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>София Бусурина — команда ИИ-агентов для вашего бизнеса</title>
-<meta name="description" content="Настрою вам команду ИИ-агентов, как у меня: рассылки, посты, отчёты и задачи со созвонов. Три формата: самостоятельно, вместе, под ключ.">
+<meta name="description" content="Настрою вам команду ИИ-агентов, как у меня: отчёты, продажи и CRM, письма и посты, задачи со созвонов. Базовый курс, вместе со мной или под ключ.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2716%27 fill=%27%239C24FC%27/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -360,17 +360,101 @@
     .ribbon .wrap{font-size:12px}
     .nums{grid-template-columns:1fr}
   }
+
+  /* ---------- 30.11: подача по образцу лаконичных лендингов ---------- */
+  .chips{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px}
+  .chips span{padding:9px 16px;border-radius:999px;border:1px solid rgba(236,167,249,.4);background:rgba(10,10,20,.55);
+    font-size:14px;font-weight:600;color:#F1EEF7}
+
+  .levels{margin-top:48px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .level{padding:30px 28px;display:flex;flex-direction:column}
+  .level .lv-n{font-size:44px;font-weight:900;line-height:1;color:rgba(236,167,249,.35)}
+  .level h3{margin-top:12px;font-size:24px;font-weight:900;text-transform:uppercase}
+  .level p{margin-top:10px;font-size:16px;color:var(--text-2);flex:1}
+  .level .lv-you{margin-top:20px;padding-top:14px;border-top:1px solid var(--card-line);font-size:14px;font-weight:700;
+    letter-spacing:.06em;text-transform:uppercase;color:var(--text-2)}
+  .level.top3{border-color:rgba(236,167,249,.75);box-shadow:0 0 60px rgba(156,36,252,.35);
+    background:linear-gradient(180deg,rgba(60,22,96,.9),rgba(22,18,34,.95))}
+  .level.top3 .lv-n{color:var(--violet-light)}
+  .level.top3 p{color:#E7E4EF}
+  .level.top3 .lv-you{color:var(--violet-light)}
+  .after-note{margin-top:26px;font-size:18px;color:#E7E4EF;max-width:760px}
+  .after-note b{color:#fff}
+
+  .case-grid{margin-top:48px;display:grid;grid-template-columns:1fr 400px;gap:48px;align-items:start}
+  .case-who{font-size:15px;color:var(--text-2)}
+  .case-who b{display:block;font-size:22px;color:#fff;font-weight:800}
+  .case-quote{margin-top:24px;padding:4px 0 4px 22px;border-left:3px solid var(--violet);font-size:21px;line-height:1.45;font-weight:600;color:#F1EEF7}
+  .case-does{margin-top:30px;list-style:none;display:grid;gap:12px;font-size:16.5px;color:#E7E4EF}
+  .case-does li{padding-left:28px;position:relative}
+  .case-does li::before{content:"✓";position:absolute;left:0;top:0;color:var(--violet-light);font-weight:800}
+  .stats{margin-top:32px;display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  .stat{padding:22px 24px}
+  .stat b{display:block;font-size:clamp(28px,3vw,40px);font-weight:900;line-height:1;white-space:nowrap}
+  .stat span{display:block;margin-top:8px;font-size:14px;color:var(--text-2);line-height:1.35}
+  .stats.four{grid-template-columns:repeat(4,1fr)}
+  .case-shot{padding:10px;border-radius:22px}
+  .case-shot img{border-radius:14px;width:100%}
+  .case-shot figcaption{padding:12px 8px 4px;font-size:13px;color:var(--text-2)}
+
+  .gallery{margin-top:48px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:start}
+  .gallery .shot img{width:100%;height:260px;object-fit:cover;object-position:50% 20%}
+  .gallery .shot.wide{grid-column:span 2}
+  .gallery .shot.wide img{height:420px;object-position:0 0}
+  .gallery .shot.tall img{height:420px;object-position:50% 0}
+
+  .feat-sm{margin-top:56px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .feat-sm .feat{padding:24px}
+  .feat-sm .feat h3{margin-top:14px;font-size:17px}
+  .feat-sm .feat p{font-size:14.5px}
+  .disclaimer{margin-top:18px;font-size:14px;color:var(--text-2);max-width:760px}
+  .center-act{margin-top:40px;display:flex;flex-wrap:wrap;gap:16px}
+
+  @media (max-width:1100px){
+    .feat-sm{grid-template-columns:1fr 1fr}
+    .stats.four{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:980px){
+    .levels,.case-grid,.gallery{grid-template-columns:1fr}
+    .gallery .shot.wide{grid-column:auto}
+    .gallery .shot.wide img,.gallery .shot.tall img{height:auto}
+    .gallery .shot img{height:auto}
+    .case-shot{max-width:420px}
+  }
+  @media (max-width:560px){
+    .feat-sm,.stats{grid-template-columns:1fr}
+    .stats.four{grid-template-columns:1fr}
+    .case-quote{font-size:18px}
+  }
+
+  .kcases{margin-top:48px;display:grid;gap:24px}
+  .kcase{display:grid;grid-template-columns:1fr 1.15fr;gap:40px;align-items:center;padding:34px}
+  .kcase:nth-child(even) .kc-img{order:-1}
+  .kc-tag{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--violet-light)}
+  .kcase h3{margin-top:10px;font-size:26px;font-weight:900;line-height:1.15;text-transform:uppercase}
+  .kcase p{margin-top:12px;font-size:16px;color:var(--text-2)}
+  .kcase ul{list-style:none;margin-top:18px;display:grid;gap:10px;font-size:15.5px;color:#E7E4EF}
+  .kcase li{padding-left:26px;position:relative}
+  .kcase li::before{content:"✓";position:absolute;left:0;top:0;color:var(--violet-light);font-weight:800}
+  .kc-res{margin-top:20px;padding:14px 18px;border-radius:14px;background:rgba(156,36,252,.14);border:1px solid rgba(236,167,249,.3);font-size:15px;color:#F1EEF7}
+  .kc-res b{color:#fff}
+  .kc-img img{width:100%;border-radius:16px;border:1px solid var(--card-line)}
+  .kc-img.pair{display:grid;grid-template-columns:1.9fr 1fr;gap:14px;align-items:center}
+  .kc-img.trio{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:12px;align-items:center}
+  .kc-img .stack{display:grid;gap:14px}
+  @media (max-width:980px){
+    .kcase{grid-template-columns:1fr;gap:24px;padding:24px}
+    .kcase:nth-child(even) .kc-img{order:0}
+  }
 </style>
-</head>
 <body>
 
 <header class="top at-hero">
   <div class="wrap">
     <a href="#"><img class="sign" src="assets/podpis.png" alt="София Бусурина"></a>
     <nav class="nav">
-      <a href="#istoriya">Моя история</a>
-      <a href="#plusy">Что даёт</a>
-      <a href="#sfery">Для кого</a>
+      <a href="#urovni">Что такое агент</a>
+      <a href="#keys">Кейсы</a>
       <a href="#kak">Как это работает</a>
       <a href="#obo-mne">Обо мне</a>
       <a href="#pakety">Пакеты</a>
@@ -393,7 +477,10 @@
       </div>
       <span class="kicker">Настройка ИИ-агентов</span>
       <h1><span class="acc">Тоже хотите агента,</span> который работает за 30 человек?</h1>
-      <p class="sub">Я сократила команду в 4 раза, а работы меньше не стало. Её делают <b class="nw">ИИ-агенты</b>: письма, отчёты, контроль продаж, задачи со созвонов. Настрою такую же систему вам, <b>даже если вы никогда не программировали</b>.</p>
+      <p class="sub">Вы ставите задачу обычными словами. Агент делает её сам и приносит готовый результат. Я так сократила команду <b class="nw">в 4 раза</b> и настрою такую же систему вам.</p>
+      <div class="chips">
+        <span>Отчёты</span><span>Продажи и CRM</span><span>Письма и посты</span><span>Задачи со созвонов</span><span>Контроль менеджеров</span>
+      </div>
       <div class="actions">
         <a class="btn" href="#pakety">Выбрать пакет <span class="arr">→</span></a>
         <a class="btn-ghost" href="#konsultaciya">Консультация 15 минут бесплатно</a>
@@ -407,165 +494,201 @@
   </div></div>
 </section>
 
-<!-- ===== 2. Узнаёте себя ===== -->
-<section>
+<!-- ===== 2. Три уровня ===== -->
+<section id="urovni">
   <div class="wrap">
-    <div class="kicker">Знакомо?</div>
-    <h2 class="h2"><span class="acc">Нейросеть есть,</span> а рутина осталась</h2>
-    <div class="pains">
-      <div class="card pain">Половина дня уходит на работу, которую можно отдать: свести цифры, переписать текст за сотрудником, напомнить о сроках.</div>
-      <div class="card pain">ChatGPT пишет текст, но скопировать, отправить, свести таблицу и проверить всё равно приходится вам.</div>
-      <div class="card pain">Менеджер забыл перезвонить, клиент ушёл к конкуренту, а вы узнали об этом через месяц.</div>
-      <div class="card pain">Работы на большую команду, а каждый новый сотрудник означает зарплату, налоги, отпуск и больничные.</div>
+    <div class="kicker">Три уровня работы с нейросетью</div>
+    <h2 class="h2"><span class="acc">На каком уровне</span> вы сейчас?</h2>
+    <p class="lead">Большинство пользуется нейросетью на первом уровне. Вот чем они отличаются.</p>
+    <div class="levels">
+      <div class="card level">
+        <div class="lv-n">1</div>
+        <h3>Чат</h3>
+        <p>Вы спрашиваете, нейросеть отвечает. Дальше копируете, отправляете и проверяете сами.</p>
+        <div class="lv-you">Работу делаете вы</div>
+      </div>
+      <div class="card level">
+        <div class="lv-n">2</div>
+        <h3>Ассистент</h3>
+        <p>Помнит ваш стиль и бизнес, отвечает точнее. Но без вашего запроса не сделает ни шага.</p>
+        <div class="lv-you">Вы просите каждый раз</div>
+      </div>
+      <div class="card level top3">
+        <div class="lv-n">3</div>
+        <h3>Агент</h3>
+        <p>Сам заходит в CRM, по расписанию собирает отчёт, ставит задачи менеджерам и приносит готовое.</p>
+        <div class="lv-you">Вы руководите, он работает</div>
+      </div>
     </div>
+    <p class="after-note">Я настраиваю <b>третий уровень</b>: вы перестаёте делать каждую мелочь руками и управляете результатом.</p>
   </div>
 </section>
 
-<!-- ===== 3. Что такое агент ===== -->
-<section class="what">
-  <div class="wrap">
-    <div class="kicker">Что такое ИИ-агент</div>
-    <h2 class="h2"><span class="acc">Не чат,</span> а сотрудник</h2>
-    <p class="lead">ChatGPT тоже умеет помнить вас. Но он <b>отвечает</b>, когда вы спрашиваете. Агент <b>делает работу</b>: сам заходит в CRM, собирает отчёт, отправляет его вам и ставит задачи. Как сотрудник, которому однажды всё объяснили.</p>
-    <div class="compare">
-      <div class="card col muted">
-        <div class="col-title">Обычный чат с нейросетью</div>
-        <ul>
-          <li>Отвечает, только когда вы ему пишете</li>
-          <li>Даёт текст или совет, а дальше всё делаете вы: переносите, отправляете, сводите</li>
-          <li>Не видит вашу CRM, почту, записи созвонов и файлы на компьютере</li>
-          <li>Один помощник на всё, результат никто не проверяет</li>
-        </ul>
-      </div>
-      <div class="card col bright">
-        <div class="col-title">ИИ-агент</div>
-        <ul>
-          <li>Работает сам по расписанию: утром отчёт уже в Телеграме, без вашего запроса</li>
-          <li>Доводит до результата: готовый файл, письмо, задача на доске</li>
-          <li>Подключён к вашей CRM, почте, Зуму и файлам на компьютере</li>
-          <li>Команда ролей: управляющий раздаёт задачи и проверяет работу исполнителей</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== 4. Моя история ===== -->
+<!-- ===== 3. Моя история ===== -->
 <section class="story" id="istoriya">
   <div class="wrap story-grid">
     <div>
       <div class="kicker">Моя история</div>
       <h2 class="h2"><span class="acc">Команда меньше <span class="nw">в 4 раза,</span></span> а работы не меньше</h2>
-      <p class="txt">Я продюсер самой крупной академии переговоров в России: запускаю онлайн-курсы, которые покупают тысячи людей. Один запуск означает сотни писем, постов, отчётов и созвонов.</p>
-      <p class="txt">В этом году команду пришлось сократить в 4 раза. Работы меньше не стало. Нанимать людей заново я не стала: <b>собрала команду из <span class="nw">ИИ-агентов</span></b>.</p>
-      <p class="txt">Теперь я пишу задачу одной фразой, как сотруднику в мессенджере, и получаю готовый результат. Утром в Телеграме уже лежит отчёт, хотя я никого об этом не просила.</p>
+      <p class="txt">Я продюсер самой крупной академии переговоров в России. Один запуск курса означает сотни писем, постов, отчётов и созвонов.</p>
+      <p class="txt">В этом году команду пришлось сократить в 4 раза. Нанимать заново я не стала: <b>собрала команду из <span class="nw">ИИ-агентов</span></b>. Теперь я пишу задачу одной фразой и получаю готовое.</p>
     </div>
     <div class="card today">
       <div class="today-title">Что агенты делают за меня каждый день</div>
       <ul>
-        <li><b>Утром</b> присылают в Телеграм сводку: что продано вчера и какие задачи на сегодня. Текстом и голосом. <b>Вечером</b> присылают итоги дня</li>
-        <li>Сами берут данные из CRM: заявки, сделки, звонки отдела продаж</li>
-        <li>Пишут письма в базу Академии и сообщения в бот</li>
-        <li>Пишут статьи в Дзен, посты и карусели для моих соцсетей моим голосом</li>
-        <li>Слушают записи созвонов в Зуме и раскладывают задачи по доске</li>
-        <li>Проверяют отчёты подрядчиков по чек-листу</li>
+        <li><b>Утром и вечером</b> присылают в Телеграм сводку по продажам и задачам, текстом и голосом</li>
+        <li>Сами берут из CRM заявки, сделки и звонки отдела продаж</li>
+        <li>Пишут письма, посты и статьи моим голосом</li>
+        <li>Слушают записи созвонов и раскладывают задачи по доске</li>
         <li>Считают цифры запуска: заявки, оплаты, конверсии</li>
       </ul>
     </div>
   </div>
 </section>
 
-<!-- ===== Что это даёт ===== -->
-<section class="gains" id="plusy">
+<!-- ===== 4. Кейс Руслана ===== -->
+<section class="case" id="otzyv">
   <div class="wrap">
-    <div class="kicker">Что это даёт мне</div>
-    <h2 class="h2"><span class="acc">Месяцы работы</span> теперь занимают дни</h2>
-    <div class="gain-grid">
-      <div class="card gain">
-        <div class="g-ico">🚀</div>
-        <h3>Запускаю любую идею</h3>
-        <p>Быстро собираю и сразу проверяю на людях. Не нужно искать подрядчиков и ждать неделями.</p>
-      </div>
-      <div class="card gain">
-        <div class="g-ico">🧩</div>
-        <h3>Делаю любой прототип</h3>
-        <p>Сайт, приложение, бот, презентация, таблица с расчётами: рабочий вариант за день.</p>
-      </div>
-      <div class="card gain">
-        <div class="g-ico">⚡</div>
-        <h3>Закрываю невероятное количество задач</h3>
-        <p>За короткое время делаю то, на что раньше уходили месяцы.</p>
-      </div>
-      <div class="card gain big">
-        <div class="g-price"><b class="acc">≈ 4 000 ₽</b><span>в месяц</span></div>
-        <div>
-          <h3>Ассистент с <span class="nw">IQ 130+</span></h3>
-          <p>По тестам IQ лучшие нейросети умнее 98% людей. Мой ассистент работает 24/7, не болеет, не выгорает и нормально воспринимает критику.</p>
+    <div class="kicker">Кейс клиента</div>
+    <h2 class="h2"><span class="acc">ИИ-РОП</span> на заводе</h2>
+    <div class="case-grid">
+      <div>
+        <div class="case-who"><b>Руслан Рустамов</b>директор завода лестниц «Арлис»</div>
+        <p class="case-quote">«Потрясающий помощник, который увеличивает эффективность и снижает затраты моего личного времени»</p>
+        <ul class="case-does">
+          <li>Анализирует звонки менеджеров в CRM</li>
+          <li>Дважды в день делает срез по продажам и называет клиентов, которым нужно внимание</li>
+          <li>Проверяет карточки и проекты, ставит задачи менеджерам в личку</li>
+          <li>Следит за движением сделок по воронке</li>
+        </ul>
+        <div class="stats">
+          <div class="card stat"><b class="acc">5–6 часов</b><span>в неделю экономит директору</span></div>
+          <div class="card stat"><b class="acc">≈ месяц</b><span>жизни в год, по подсчёту Руслана</span></div>
         </div>
       </div>
-    </div>
-    <div class="skills-title">Агенты закрывают</div>
-    <div class="skills">
-      <span>Стратегия</span><span>Креатив</span><span>Цифры</span><span>Дизайн</span><span>Копирайтинг</span>
-      <span>Программирование</span><span>Управление</span><span>Тайм-менеджмент</span><span>Отчётность</span><span>SMM</span>
-      <span class="more">и многое другое</span>
+      <figure class="card case-shot">
+        <img src="assets/otzyv-ruslan.jpg" alt="Отзыв Руслана Рустамова в Телеграме" loading="lazy">
+        <figcaption>Сообщение от Руслана в Телеграме</figcaption>
+      </figure>
     </div>
   </div>
 </section>
 
-<!-- ===== Сферы ===== -->
-<section class="spheres" id="sfery">
+<!-- ===== 5. Кейсы ===== -->
+<section id="keys">
   <div class="wrap">
-    <div class="kicker">Не только для запусков</div>
-    <h2 class="h2"><span class="acc">Агенты работают</span> в любом бизнесе</h2>
-    <p class="lead">Запуски просто мой пример. Агентам всё равно, что вы продаёте: курсы, оборудование или услуги. <b>Агенты закрывают</b> стратегию, креатив, цифры, дизайн, копирайтинг, программирование, управление, тайм-менеджмент, отчётность, SMM и многое другое.</p>
-    <div class="sph-grid">
-      <div class="card sph">
-        <div class="sph-who">Производство и завод</div>
-        <ul>
-          <li><b>ИИ-РОП</b> каждый день проверяет сделки и звонки менеджеров в CRM</li>
-          <li>Находит зависшие заявки и напоминает, кому позвонить</li>
-          <li>Утром отчёт директору: продажи, заказы, отгрузки</li>
-          <li>Конспект планёрки с поручениями и сроками</li>
-        </ul>
+    <div class="kicker">Сделано с агентами</div>
+    <h2 class="h2"><span class="acc">Что агенты</span> уже сделали у меня</h2>
+    <p class="lead">Это реальные задачи, которые я отдала агентам. Работу команды на недели они делают за дни.</p>
+    <div class="kcases">
+
+      <div class="card kcase">
+        <div>
+          <div class="kc-tag">Академия переговоров</div>
+          <h3>Демо-неделя курса «Мастер переговоров»</h3>
+          <p>Неделя бесплатного доступа к курсу, чтобы человек попробовал и купил.</p>
+          <ul>
+            <li>Личный кабинет на ГетКурсе с планом на каждый день</li>
+            <li>Лендинг и ТЗ дизайнеру</li>
+            <li>Больше 10 писем и сообщений в бот: план дня, напоминания перед эфирами, продление доступа</li>
+            <li>Посты, баннеры и видеоприглашения</li>
+          </ul>
+        </div>
+        <div class="kc-img stack">
+          <img src="assets/keys-demo-raspisanie.jpg" alt="Кабинет демо-недели: план по дням" loading="lazy">
+          <img src="assets/keys-demo-trenazher.jpg" alt="Кабинет демо-недели: блок ИИ-тренажёра" loading="lazy">
+        </div>
       </div>
-      <div class="card sph">
-        <div class="sph-who">Отдел продаж</div>
-        <ul>
-          <li>Разбирает звонки и переписку менеджеров по скриптам</li>
-          <li>Пишет коммерческие предложения и ответы клиентам</li>
-          <li>Считает план и факт, конверсию по каждому менеджеру</li>
-          <li>Вечером итоги дня в Телеграм</li>
-        </ul>
+
+      <div class="card kcase">
+        <div>
+          <div class="kc-tag">Академия переговоров</div>
+          <h3>ИИ-тренажёр «Мистер Рацио»</h3>
+          <p>Приложение для учеников курса «Мастер переговоров». Собрано без программиста за две недели.</p>
+          <ul>
+            <li>Спарринги с трудными собеседниками: Танк, Подросток, Робкий, Лидер</li>
+            <li>Разбор и оценка после каждого разговора</li>
+            <li>Подготовка к реальной встрече и карта навыков</li>
+            <li>Открывается без VPN, ставится на телефон иконкой</li>
+          </ul>
+        </div>
+        <div class="kc-img"><img src="assets/keys-trenazher-ekrany.jpg" alt="Экраны ИИ-тренажёра" loading="lazy"></div>
       </div>
-      <div class="card sph">
-        <div class="sph-who">Эксперт и онлайн-школа</div>
-        <ul>
-          <li>Рассылки, посты, статьи и карусели вашим голосом</li>
-          <li>Цифры запуска: заявки, оплаты, конверсии</li>
-          <li>Проверка отчётов кураторов и подрядчиков</li>
-          <li>Сценарии вебинаров и тексты лендингов</li>
-        </ul>
+
+      <div class="card kcase">
+        <div>
+          <div class="kc-tag">Академия переговоров</div>
+          <h3>Чёрная пятница «Сейф»</h3>
+          <p>Распродажа курсов с игрой: участники каждый день собирали цифры кода от сейфа.</p>
+          <ul>
+            <li>Концепция и механика по дням</li>
+            <li>Больше 50 писем и сообщений в бот за 13 дней</li>
+            <li>14 баннеров в одном стиле</li>
+            <li>ТЗ лендинга, подарочное «Досье переговорщика», сверка неоплат в CRM</li>
+          </ul>
+        </div>
+        <div class="kc-img"><img src="assets/keys-chp.jpg" alt="Баннер Чёрной пятницы" loading="lazy"></div>
       </div>
-      <div class="card sph">
-        <div class="sph-who">Услуги и агентства</div>
-        <ul>
-          <li>Принимает заявки и готовит ответ клиенту</li>
-          <li>Договоры и КП по вашим шаблонам</li>
-          <li>Задачи по клиентам после созвона сразу на доске</li>
-          <li>Контроль сроков: напоминает, что горит</li>
-        </ul>
+
+      <div class="card kcase">
+        <div>
+          <div class="kc-tag">Мой курс</div>
+          <h3>Онлайн-курс по ИИ-агентам</h3>
+          <p>Агент собрал курс на ГетКурсе почти без моих рук.</p>
+          <ul>
+            <li>Смонтировал видеоуроки из записей Зума</li>
+            <li>Сделал обложки, тайм-коды, конспекты и задания</li>
+            <li>Сам выложил уроки в ГетКурс и оформил страницу курса</li>
+          </ul>
+        </div>
+        <div class="kc-img"><img src="assets/gal-kurs.jpg" alt="Баннер курса по ИИ-агентам" loading="lazy"></div>
       </div>
+
+      <div class="card kcase">
+        <div>
+          <div class="kc-tag">Для себя</div>
+          <h3>Планировщик «Продюсер дня»</h3>
+          <p>Свой задачник, который подошёл мне лучше любого готового.</p>
+          <ul>
+            <li>Доска задач по проектам, цели, привычки и рефлексия</li>
+            <li>Агенты сами ставят задачи и отмечают сделанное</li>
+            <li>Каждое утро помощница Афина присылает сводку голосом</li>
+          </ul>
+        </div>
+        <div class="kc-img pair">
+          <img src="assets/doska-zadach.jpg" alt="Доска задач «Продюсер дня»" loading="lazy">
+          <img src="assets/afina-svodka.jpg" alt="Утренняя сводка Афины голосом" loading="lazy">
+        </div>
+      </div>
+
+      <div class="card kcase">
+        <div>
+          <div class="kc-tag">Личный бренд</div>
+          <h3>Контент моим голосом</h3>
+          <p>Агент-копирайтер пишет, агент-управляющий проверяет по моему стилю.</p>
+          <ul>
+            <li>Статьи в Дзен по расписанию</li>
+            <li>Карусели для Instagram и Телеграма</li>
+            <li>Обложки и титры для рилс</li>
+          </ul>
+        </div>
+        <div class="kc-img trio">
+          <img src="assets/gal-karusel.jpg" alt="Карусель «7 ИИ-ассистентов»" loading="lazy">
+          <img src="assets/gal-rils.jpg" alt="Обложка рилс" loading="lazy">
+          <img src="assets/gal-dzen.jpg" alt="Обложка статьи в Дзене" loading="lazy">
+        </div>
+      </div>
+
     </div>
   </div>
 </section>
 
-<!-- ===== 5. Как это устроено ===== -->
+<!-- ===== 6. Как это устроено ===== -->
 <section class="how" id="kak">
   <div class="wrap">
     <div class="kicker">Как это устроено</div>
     <h2 class="h2"><span class="acc">Управляющий</span> и его команда</h2>
-    <p class="lead">Вы общаетесь с одним главным агентом, как с руководителем. <b>Он сам решает, кому из агентов отдать задачу</b>, проверяет результат и возвращает слабое на доработку. Вам приходит готовое.</p>
+    <p class="lead">Вы пишете одному главному агенту. <b>Он сам решает, кому отдать задачу</b>, проверяет результат и возвращает слабое на доработку. Вам приходит готовое.</p>
 
     <div class="scheme">
       <div class="card node me">
@@ -577,121 +700,145 @@
       <div class="card node boss">
         <div class="role">Главный агент</div>
         <div class="name">Управляющий</div>
-        <div class="what">Выбирает исполнителя, проверяет текст по вашему голосу, отдаёт вам готовое</div>
+        <div class="what">Выбирает исполнителя, проверяет по вашему голосу, отдаёт готовое</div>
         <div class="mine">у меня это Афина</div>
       </div>
       <div class="team">
-        <div class="card node"><div class="role">Агент</div><div class="name">Рассылки</div><div class="what">Письма на почту и сообщения в бот</div><div class="mine">у меня это Рацио</div></div>
-        <div class="card node"><div class="role">Агент</div><div class="name">Соцсети</div><div class="what">Статьи, посты и карусели вашим голосом</div><div class="mine">у меня это Майя</div></div>
-        <div class="card node"><div class="role">Агент</div><div class="name">ИИ-РОП и отчёты</div><div class="what">Проверяет сделки и звонки в CRM, сводки продаж, задачи со созвонов</div></div>
+        <div class="card node"><div class="role">Агент</div><div class="name">Рассылки</div><div class="what">Письма и сообщения в бот</div><div class="mine">у меня это Рацио</div></div>
+        <div class="card node"><div class="role">Агент</div><div class="name">Соцсети</div><div class="what">Статьи, посты и карусели</div><div class="mine">у меня это Майя</div></div>
+        <div class="card node"><div class="role">Агент</div><div class="name">ИИ-РОП и отчёты</div><div class="what">Сделки и звонки в CRM, сводки продаж</div></div>
       </div>
     </div>
-    <p class="scheme-note">Состав команды подбираем под ваш бизнес: у эксперта одни агенты, у завода или агентства другие.</p>
+    <p class="scheme-note">Состав команды подбираем под ваш бизнес.</p>
 
-    <div class="features">
+    <div class="feat-sm">
       <div class="card feat">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3a3 3 0 0 0-3 3v.5A3 3 0 0 0 4 9.3 3 3 0 0 0 5 14.5V15a3 3 0 0 0 4 2.8V21M15 3a3 3 0 0 1 3 3v.5a3 3 0 0 1 2 2.8 3 3 0 0 1-1 5.2V15a3 3 0 0 1-4 2.8V21M9 3h6M12 3v18"/></svg></div>
         <h3>Память</h3>
-        <p>База знаний о бизнесе: продукты, клиенты, регламенты и правила лежат в файлах, и её видит каждый агент команды.</p>
+        <p>Продукты, клиенты и правила лежат в файлах. Объяснять заново не нужно.</p>
       </div>
       <div class="card feat">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3z"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></div>
         <h3>Ваш голос</h3>
-        <p>Тексты пишутся по описанию вашего стиля: словами, оборотами и запретами. Поэтому они звучат как вы, а не как нейросеть.</p>
+        <p>Тексты звучат как вы, а не как нейросеть.</p>
       </div>
       <div class="card feat">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></div>
-        <h3>Отчёты утром и вечером</h3>
-        <p>Утром в Телеграм приходит, что продано вчера и какие задачи на сегодня, а вечером итоги дня. Текстом и голосом.</p>
-      </div>
-      <div class="card feat">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3"/></svg></div>
-        <h3>Задачи из Зума</h3>
-        <p>После созвона агент читает запись, пишет конспект и раскладывает задачи по доске.</p>
-      </div>
-      <div class="card feat">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16M15 4v16"/></svg></div>
-        <h3>Доска задач</h3>
-        <p>Своя доска задач. Агенты сами ставят задачи, переносят сроки и отмечают сделанное.</p>
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7V3M15 7V3M7 7h10v4a5 5 0 0 1-10 0V7zM12 16v5"/></svg></div>
+        <h3>Подключение к CRM</h3>
+        <p>Через MCP, безопасный «переходник». Агент сам видит заявки, сделки и оплаты.</p>
       </div>
       <div class="card feat">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
-        <h3>Работа по расписанию</h3>
-        <p>Отчёты, сводки и резервные копии собираются сами в нужный час, пока вы заняты.</p>
-      </div>
-      <div class="card feat wide">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7V3M15 7V3M7 7h10v4a5 5 0 0 1-10 0V7zM12 16v5"/></svg></div>
-        <h3>Подключение к вашей CRM</h3>
-        <p>Подключаем агента к CRM через MCP. Это безопасный «переходник» между нейросетью и вашими сервисами. Агент сам видит заявки, сделки и оплаты, считает цифры и собирает отчёты: не нужно ничего выгружать и пересылать вручную.</p>
-      </div>
-    </div>
-
-    <!-- ПОДСТАВИТЬ: скриншоты чата с Афиной и утренней сводки -->
-    <div class="shots">
-      <figure class="card shot">
-        <img src="assets/doska-zadach.jpg" alt="Доска задач, которую ведут агенты">
-        <figcaption>Моя доска задач «Продюсер дня»: агенты сами ставят задачи, переносят сроки и отмечают сделанное</figcaption>
-      </figure>
-      <div class="shot-col">
-        <figure class="card shot"><div class="placeholder">Сюда скриншот:<br>задача управляющему и готовый результат</div></figure>
-        <figure class="card shot"><div class="placeholder">Сюда скриншот:<br>утренняя сводка в Телеграм</div></figure>
+        <h3>По расписанию</h3>
+        <p>Отчёты утром и вечером приходят в Телеграм сами.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ===== Сотрудник или агент ===== -->
-<section class="what vs">
+<!-- ===== 7. Что это даёт ===== -->
+<section class="gains" id="plusy">
   <div class="wrap">
-    <div class="kicker">Посчитайте сами</div>
-    <h2 class="h2"><span class="acc">Сотрудник</span> или агент</h2>
-    <p class="lead">Копирайтер, ассистент, аналитик, руководитель отдела продаж. Каждый из них на зарплате обходится в десятки тысяч рублей в месяц. <b>Агенты делают их работу за ≈ 4 000 ₽ в месяц</b> на подписки.</p>
+    <div class="kicker">Сколько это экономит</div>
+    <h2 class="h2"><span class="acc">Месяцы работы</span> теперь занимают дни</h2>
+    <div class="stats four">
+      <div class="card stat"><b class="acc">в 4 раза</b><span>меньше моя команда, а работы столько же</span></div>
+      <div class="card stat"><b class="acc">≈ 4 000 ₽</b><span>в месяц стоят все подписки</span></div>
+      <div class="card stat"><b class="acc">24/7</b><span>без больничных, отпусков и выгорания</span></div>
+      <div class="card stat"><b class="acc">IQ 130+</b><span>у лучших нейросетей по тестам: умнее 98% людей</span></div>
+    </div>
+    <div class="skills-title">Агенты закрывают</div>
+    <div class="skills">
+      <span>Стратегия</span><span>Креатив</span><span>Цифры</span><span>Дизайн</span><span>Копирайтинг</span>
+      <span>Программирование</span><span>Управление</span><span>Тайм-менеджмент</span><span>Отчётность</span><span>SMM</span>
+      <span class="more">и многое другое</span>
+    </div>
+    <p class="disclaimer">Это мой пример, а не гарантия такой же экономии у каждого. Подписки на программу-ассистента и нейросеть оплачиваются отдельно.</p>
+    <div class="center-act">
+      <a class="btn" href="#pakety">Выбрать пакет <span class="arr">→</span></a>
+      <a class="btn-ghost" href="#konsultaciya">Консультация 15 минут бесплатно</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 8. С одной задачи ===== -->
+<section class="spheres" id="sfery">
+  <div class="wrap">
+    <div class="kicker">С чего начать</div>
+    <h2 class="h2"><span class="acc">Начнём</span> с одной задачи</h2>
+    <p class="lead">Не всё сразу. Берём задачу, на которую у вас уходит больше всего времени, и отдаём её первому агенту. Когда он заработает, по той же схеме подключаем следующих.</p>
+    <div class="sph-grid">
+      <div class="card sph">
+        <div class="sph-who">Производство</div>
+        <ul>
+          <li><b>ИИ-РОП</b> проверяет сделки и звонки в CRM</li>
+          <li>Утром отчёт директору: продажи, заказы, отгрузки</li>
+          <li>Поручения с планёрки с ответственными и сроками</li>
+        </ul>
+      </div>
+      <div class="card sph">
+        <div class="sph-who">Отдел продаж</div>
+        <ul>
+          <li>Разбор звонков по скриптам</li>
+          <li>Коммерческие предложения и ответы клиентам</li>
+          <li>План и факт по каждому менеджеру</li>
+        </ul>
+      </div>
+      <div class="card sph">
+        <div class="sph-who">Эксперт и онлайн-школа</div>
+        <ul>
+          <li>Рассылки, посты и статьи вашим голосом</li>
+          <li>Цифры запуска: заявки, оплаты, конверсии</li>
+          <li>Лендинги, сценарии вебинаров, уроки</li>
+        </ul>
+      </div>
+      <div class="card sph">
+        <div class="sph-who">Услуги и агентства</div>
+        <ul>
+          <li>Ответы на заявки</li>
+          <li>Договоры и КП по вашим шаблонам</li>
+          <li>Задачи после созвона сразу на доске</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 9. Кому подойдёт ===== -->
+<section class="what fit">
+  <div class="wrap">
+    <div class="kicker">Честно</div>
+    <h2 class="h2"><span class="acc">Кому подойдёт,</span> а кому нет</h2>
     <div class="compare">
-      <div class="card col muted">
-        <div class="col-title">Сотрудник на зарплате</div>
-        <ul>
-          <li>Зарплата и налоги каждый месяц</li>
-          <li>Отпуск, больничные, увольнение в разгар запуска</li>
-          <li>Работает 8 часов в день, 5 дней в неделю</li>
-          <li>Нужно найти, обучить и проверять</li>
-        </ul>
-      </div>
       <div class="card col bright">
-        <div class="col-title">Ваш ИИ-агент</div>
+        <div class="col-title">Подойдёт</div>
         <ul>
-          <li>≈ 4 000 ₽ в месяц за подписки</li>
-          <li>Работает 24/7, не болеет и не выгорает</li>
-          <li>Знает ваш бизнес и пишет вашим голосом</li>
-          <li>Делает задачу за минуты и спокойно переделывает по вашим правкам</li>
+          <li>Работы больше, чем людей, а нанимать долго и дорого</li>
+          <li>Слишком многое держится лично на вас</li>
+          <li>Вы готовы первые 1–2 недели доучивать агента, как нового сотрудника</li>
+          <li>Есть компьютер и ≈ 4 000 ₽ в месяц на подписки</li>
+        </ul>
+      </div>
+      <div class="card col muted">
+        <div class="col-title">Не подойдёт</div>
+        <ul>
+          <li>Ждёте волшебную кнопку без единой задачи</li>
+          <li>Данные компании нельзя передавать облачной нейросети</li>
+          <li>Хотите просто посмотреть на нейросети из интереса</li>
         </ul>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ===== 6. Призыв ===== -->
-<section class="cta-sec">
-  <div class="wrap">
-    <div class="card cta">
-      <h2 class="h2"><span class="acc">Тоже хотите своего агента,</span> который делает работу за 30 человек?</h2>
-      <p class="lead">Настрою вам такую же систему: под ваш бизнес, ваш голос и ваши задачи.</p>
-      <div class="actions">
-        <a class="btn" href="#pakety">Выбрать пакет <span class="arr">→</span></a>
-        <a class="btn-ghost" href="#konsultaciya">Консультация 15 минут бесплатно</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== 4. Обо мне ===== -->
+<!-- ===== 10. Обо мне ===== -->
 <section class="about" id="obo-mne">
   <div class="wrap about-grid">
-    <div class="about-photo"><img src="assets/sofia-laptop.jpg" alt="София Бусурина за работой"></div>
+    <div class="about-photo"><img src="assets/sofia-laptop.jpg" alt="София Бусурина за работой" loading="lazy"></div>
     <div>
       <div class="kicker">Обо мне</div>
       <h2 class="h2"><span class="acc">София</span> Бусурина</h2>
-      <p class="txt">Бренд-продюсер и продюсер самой крупной академии переговоров в России. Запускаю онлайн-продукты больше десяти лет.</p>
-      <p class="txt">Всё, что ставлю клиентам, сначала проверяю на своих запусках. Вы получаете рабочую систему, а не пересказ чужого курса.</p>
+      <p class="txt">Бренд-продюсер и продюсер самой крупной академии переговоров в России. Всё, что ставлю клиентам, сначала проверяю на своих запусках.</p>
       <div class="nums">
         <div class="card num"><b class="acc">50+</b><span>запусков онлайн-продуктов</span></div>
         <div class="card num"><b class="acc">15+</b><span>лет в предпринимательстве</span></div>
@@ -704,56 +851,25 @@
   </div>
 </section>
 
-<!-- ===== Кому подойдёт ===== -->
-<section class="what fit">
-  <div class="wrap">
-    <div class="kicker">Честно</div>
-    <h2 class="h2"><span class="acc">Кому подойдёт,</span> а кому нет</h2>
-    <div class="compare">
-      <div class="card col bright">
-        <div class="col-title">Подойдёт</div>
-        <ul>
-          <li>Собственнику и руководителю, у которого работы больше, чем людей</li>
-          <li>Эксперту, который сам пишет, считает и запускает</li>
-          <li>Тем, кто готов первые 1–2 недели доучивать агента, как нового сотрудника</li>
-          <li>Тем, у кого есть компьютер и ≈ 4 000 ₽ в месяц на подписки</li>
-        </ul>
-      </div>
-      <div class="card col muted">
-        <div class="col-title">Не подойдёт</div>
-        <ul>
-          <li>Тем, кто ждёт волшебную кнопку и не готов поставить агенту ни одной задачи</li>
-          <li>Компаниям, где данные нельзя передавать облачной нейросети</li>
-          <li>Тем, кто хочет просто посмотреть на нейросети из интереса</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== 5. Пакеты ===== -->
+<!-- ===== 11. Пакеты ===== -->
 <section id="pakety">
   <div class="wrap">
     <div class="kicker">Пакеты</div>
     <h2 class="h2"><span class="acc">Три пути</span> к своей команде агентов</h2>
-    <p class="lead">Результат один: у вас работают ИИ-агенты. Разница в том, сколько делаете вы, а сколько делаю я. Не знаете, что выбрать, <a href="#konsultaciya">запишитесь на бесплатную консультацию</a>.</p>
+    <p class="lead">Результат один: у вас работают ИИ-агенты. Разница в том, сколько делаете вы, а сколько я. Не знаете, что выбрать, <a href="#konsultaciya">запишитесь на бесплатную консультацию</a>.</p>
 
-    <!-- ПОДСТАВИТЬ: ссылки на оплату в href у трёх кнопок «Купить» -->
+    <!-- ПОДСТАВИТЬ: ссылки на страницы оплаты в Тильде (CloudPayments) в href у трёх кнопок «Купить» -->
     <div class="packs">
       <div class="card pack">
         <div class="tag">Сделаете сами</div>
-        <h3>Свой агент за выходные</h3>
-        <p class="short">Для тех, кто любит разбираться сам. Ставите всё по моему видео</p>
-        <div class="price">5 000 <small>₽</small></div>
-        <div class="inc">Что внутри</div>
+        <h3>Базовый курс</h3>
+        <p class="short">4 урока по созданию своей системы агентов</p>
+        <div class="price">7 500 <small>₽</small></div>
         <ul>
-          <li>Видео «С нуля до первого агента»: установка на Windows или Mac и первый запуск</li>
-          <li>«Мозг» управляющего: готовые правила, по которым он раздаёт задачи и проверяет результат</li>
-          <li>Анкета знакомства: вопросы, по которым агент узнаёт ваш бизнес, продукты и клиентов</li>
-          <li>Шаблоны агентов для текстов и соцсетей</li>
-          <li>Шаблон вашего голоса и карта задач: что отдать агентам, что оставить себе</li>
-          <li>Протокол безопасности: что нельзя давать агентам, где хранить пароли и ключи</li>
-          <li>Шпаргалка команд и чек-лист «Всё работает»</li>
+          <li>4 видеоурока: от установки до помощника, который сам присылает отчёт в Телеграм</li>
+          <li>«Мозг» управляющего и шаблоны агентов</li>
+          <li>Анкета знакомства и шаблон вашего голоса</li>
+          <li>Протокол безопасности и <span class="nw">чек-лист</span> «Всё работает»</li>
         </ul>
         <a class="btn" href="#oplata-1">Купить <span class="arr">→</span></a>
       </div>
@@ -761,15 +877,14 @@
       <div class="card pack">
         <div class="tag">Сделаем вместе</div>
         <h3>Агент за 2 часа</h3>
-        <p class="short">Уходите со встречи с работающим агентом, а не с домашним заданием</p>
-        <div class="price">15 000 <small>₽</small></div>
-        <div class="inc">Что внутри</div>
+        <p class="short">Уходите со встречи с работающим агентом</p>
+        <div class="price">20 000 <small>₽</small></div>
         <ul>
           <li>2 часа со мной в Зуме или лично в Санкт-Петербурге</li>
-          <li>Ставим всё на ваш компьютер, вам не нужно разбираться в настройках</li>
-          <li>Настраиваем управляющего и первого агента под вашу главную задачу</li>
-          <li>Агент выполняет первую реальную задачу прямо на встрече</li>
-          <li>Все материалы пакета «Свой агент за выходные»</li>
+          <li>Ставим всё на ваш компьютер</li>
+          <li>Управляющий и первый агент под вашу главную задачу</li>
+          <li>Первая реальная задача прямо на встрече</li>
+          <li>Базовый курс в подарок</li>
         </ul>
         <a class="btn" href="#oplata-2">Купить <span class="arr">→</span></a>
       </div>
@@ -778,17 +893,14 @@
         <div class="badge">Такая же система, как у меня</div>
         <div class="tag">Сделаю за вас</div>
         <h3>Команда агентов под ключ</h3>
-        <p class="short">Вся система, как в <a href="#kak">схеме выше</a>, и 30 дней поддержки. Вам остаётся ставить задачи</p>
-        <div class="price">50 000 <small>₽</small></div>
-        <div class="inc">Что внутри</div>
+        <p class="short">Вам остаётся ставить задачи</p>
+        <div class="price">70 000 <small>₽</small></div>
         <ul>
-          <li>Разбираем, какую работу вы отдаёте агентам: продажи, отчёты, тексты, созвоны</li>
-          <li>Ставлю управляющего и 2–3 агента под эти задачи</li>
-          <li>Учу агентов вашему бизнесу и голосу: продукты, клиенты, правила, примеры текстов</li>
-          <li>Подключаю агента к вашей CRM через MCP: он сам видит заявки, сделки и оплаты</li>
-          <li>Настраиваю утренние и вечерние отчёты вам в Телеграм и доску задач</li>
-          <li>30 дней поддержки в Телеграме: отвечаю на вопросы в рабочее время</li>
-          <li>Все материалы пакета «Свой агент за выходные»</li>
+          <li>Разбираем, какую работу отдаём агентам</li>
+          <li>Управляющий и 2–3 агента под ваш бизнес и голос</li>
+          <li>Подключение к CRM, отчёты утром и вечером в Телеграм</li>
+          <li>30 дней поддержки в Телеграме</li>
+          <li>Базовый курс в подарок</li>
           <li class="guar-li"><b>Гарантия «Заработает»</b></li>
         </ul>
         <a class="btn" href="#oplata-3">Купить <span class="arr">→</span></a>
@@ -800,7 +912,7 @@
       <div class="g-seal">Гарантия</div>
       <div>
         <h3>«Заработает»</h3>
-        <p>В начале пакета «Команда агентов под ключ» мы записываем, какие задачи берут на себя агенты. Если к концу 30 дней они не делают то, о чём договорились, я продолжаю настраивать бесплатно, пока не заработает.</p>
+        <p>В начале пакета «под ключ» записываем, какие задачи берут на себя агенты. Если к концу 30 дней они этого не делают, я настраиваю бесплатно, пока не заработает.</p>
       </div>
     </div>
 
@@ -811,56 +923,38 @@
         <div class="plus">+</div>
         <div class="cost"><b class="acc">от $20</b><span>в месяц, платная подписка на любую нейросеть: Claude, ChatGPT или другую</span></div>
       </div>
-      <p class="cost-note">Подписки вы оплачиваете сервисам сами, в стоимость пакетов они не входят. На консультации подскажу, какой тариф нужен под ваши задачи.</p>
+      <p class="cost-note">Подписки вы оплачиваете сервисам сами, в стоимость пакетов они не входят.</p>
     </div>
   </div>
 </section>
 
-<!-- ===== 6. Как проходит ===== -->
-<section>
-  <div class="wrap">
-    <div class="kicker">Как проходит</div>
-    <h2 class="h2"><span class="acc">Четыре шага</span> до первой задачи</h2>
-    <div class="steps">
-      <div class="card step"><h3>Консультация</h3><p>15 минут бесплатно. Понимаем, какие задачи отдать агентам и какой пакет вам подходит.</p></div>
-      <div class="card step"><h3>Оплата</h3><p>Прямо на сайте, картой. Чек приходит на почту.</p></div>
-      <div class="card step"><h3>Настройка</h3><p>Сразу получаете материалы или договариваемся о времени встречи.</p></div>
-      <div class="card step"><h3>Работа</h3><p>Агенты берут на себя тексты, отчёты и задачи, а вы возвращаете себе часы, которые уходили на рутину.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== 8. Вопросы ===== -->
+<!-- ===== 12. Вопросы ===== -->
 <section id="voprosy">
   <div class="wrap">
     <div class="kicker">Вопросы</div>
     <h2 class="h2"><span class="acc">Частые</span> вопросы</h2>
     <div class="faq">
       <details class="card"><summary>Нужно ли уметь программировать?</summary>
-        <p>Нет. Всё ставится по инструкции, а задачи агентам вы пишете обычным текстом, как сотруднику в мессенджере.</p></details>
-      <details class="card"><summary>Какой нужен компьютер?</summary>
-        <p>Обычный компьютер на Windows или Mac с интернетом.</p></details>
+        <p>Нет. Задачи агентам вы пишете обычным текстом, как сотруднику в мессенджере.</p></details>
+      <details class="card"><summary>Можно с телефона?</summary>
+        <p>Настраиваем на компьютере, Windows или Mac: агенты живут там. А задачи ставить и отчёты получать можно с телефона, через Телеграм.</p></details>
       <details class="card"><summary>На чём работают агенты?</summary>
-        <p>На нейросети Claude. Ставим её в программу-ассистента на вашем компьютере: это помощник, которому задачи пишут обычным текстом, как в мессенджере. Что удобнее вам, решим на консультации.</p></details>
-      <details class="card"><summary>Сколько стоит подписка на нейросеть?</summary>
-        <p>Зависит от сервиса и тарифа. На консультации подскажу, какой тариф нужен для ваших задач, чтобы не переплачивать.</p></details>
-      <details class="card"><summary>Где хранятся мои данные?</summary>
-        <p>Файлы, инструкции и память агентов лежат на вашем компьютере. Запросы обрабатывает нейросеть, которую вы выбрали. Пароли агентам не даём, и этому я учу отдельно.</p></details>
-      <details class="card"><summary>Чем это отличается от курса по нейросетям?</summary>
-        <p>Курс учит, а дальше вы сами. Здесь вы получаете работающую систему: в пакете «Команда агентов под ключ» я ставлю её за вас, в пакете «Агент за 2 часа» мы делаем это вместе.</p></details>
+        <p>На нейросети Claude или другой, которую вы выберете. Она стоит в программе-ассистенте на вашем компьютере.</p></details>
+      <details class="card"><summary>Безопасно ли давать агенту доступ к компьютеру?</summary>
+        <p>Агент работает только с тем, к чему вы дали доступ. Пароли агентам не даём, файлы и память лежат на вашем компьютере. В каждом пакете есть протокол безопасности.</p></details>
+      <details class="card"><summary>Что останется у меня после?</summary>
+        <p>Всё: настроенные агенты, их память о вашем бизнесе, шаблоны и инструкции. Это ваша система, а не доступ на время.</p></details>
       <details class="card"><summary>Когда будет первый результат?</summary>
-        <p>В пакете «Агент за 2 часа» агент выполняет первую задачу прямо на встрече. В пакете «Под ключ» отчёты и тексты начинают приходить сразу после настройки, а за 30 дней поддержки доводим систему до полной.</p></details>
+        <p>В пакете «Агент за 2 часа» агент выполняет первую задачу прямо на встрече. В пакете «под ключ» отчёты и тексты начинают приходить сразу после настройки.</p></details>
       <details class="card"><summary>А если не получится?</summary>
-        <p>В пакете «Под ключ» действует гарантия «Заработает»: настраиваю бесплатно, пока агенты не делают то, о чём договорились. Если начали сами и застряли, напишите мне, и подберём следующий шаг.</p></details>
-      <details class="card"><summary>Можно начать самостоятельно, а потом взять помощь?</summary>
-        <p>Да. Напишите мне, и подберём следующий шаг.</p></details>
+        <p>В пакете «под ключ» действует гарантия «Заработает». Если начали сами и застряли, напишите мне, подберём следующий шаг.</p></details>
       <details class="card"><summary>Можно встретиться лично?</summary>
-        <p>Да, если вы в Санкт-Петербурге. Два часа работы в пакете «Агент за 2 часа» можно провести у вас или в Зуме.</p></details>
+        <p>Да, если вы в Санкт-Петербурге: два часа в пакете «Агент за 2 часа» можно провести у вас.</p></details>
     </div>
   </div>
 </section>
 
-<!-- ===== 9. Консультация ===== -->
+<!-- ===== 13. Консультация ===== -->
 <!-- ПОДСТАВИТЬ: куда уходят заявки (сейчас форма никуда не отправляет) -->
 <section class="consult" id="konsultaciya">
   <div class="wrap">
@@ -868,13 +962,13 @@
       <div>
         <div class="kicker">Бесплатно</div>
         <h2 class="h2"><span class="acc">Консультация</span> 15 минут</h2>
-        <p class="lead">За 15 минут найдём 3 задачи, которые агенты могут взять у вас уже на этой неделе, и подберём пакет. Если агенты вам не нужны, так и скажу.</p>
-        <p class="ps"><b>P.S.</b> Пока вы читали эту страницу, мои агенты собрали утренний отчёт по продажам и проверили сделки в CRM. Оставьте заявку, и я покажу, что ваши агенты будут делать в первую неделю.</p>
+        <p class="lead">Найдём 3 задачи, которые агенты могут взять у вас уже на этой неделе, и подберём пакет. Если агенты вам не нужны, так и скажу.</p>
+        <p class="ps"><b>P.S.</b> Пока вы читали эту страницу, мои агенты собрали утренний отчёт по продажам и проверили сделки в CRM.</p>
       </div>
       <form class="form" id="form" novalidate>
         <label>Имя<input type="text" name="name" required autocomplete="name"></label>
         <label>Телеграм или телефон<input type="text" name="contact" required></label>
-        <label>Что хотите отдать агентам<textarea name="task" placeholder="Например: рассылки, посты, отчёты по продажам"></textarea></label>
+        <label>Что хотите отдать агентам<textarea name="task" placeholder="Например: отчёты по продажам, рассылки, посты"></textarea></label>
         <label class="agree"><input type="checkbox" name="agree" required> <span>Соглашаюсь на обработку персональных данных по <a href="#politika">политике конфиденциальности</a></span></label>
         <button class="btn" type="submit">Записаться <span class="arr">→</span></button>
         <div class="form-msg" id="form-msg"></div>
