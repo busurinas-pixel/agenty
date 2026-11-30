@@ -535,6 +535,7 @@
   }
   @media (max-width:980px){.g-grid{grid-template-columns:1fr}.g-grid .guarantee + .guarantee{margin-top:0}}
   #allrecords,.t-body{background:#0A0A14}
+  #rec6390514401{position:absolute!important;left:-10000px!important;top:0;width:1px;height:1px;overflow:hidden}
 </style>
 
 
@@ -578,7 +579,7 @@
   </div>
   <div class="ribbon"><div class="wrap">
     <span>Без программирования</span><span class="dot"></span>
-    <span>2 недели бесплатно</span><span class="dot"></span>
+    <span>Агент 2 недели бесплатно</span><span class="dot"></span>
     <span>Windows и Mac</span>
   </div></div>
 </section>
@@ -768,6 +769,22 @@
 
       <div class="card kcase">
         <div>
+          <div class="kc-tag">Академия переговоров</div>
+          <h3>Полиграфия «Набора переговорщика»</h3>
+          <p>Набор, который ученики получают посылкой по России. Агент собрал макеты всей полиграфии, подготовил их к печати под требования типографии и отправил в печать.</p>
+          <ul>
+            <li>Плакаты и рабочая тетрадь</li>
+            <li>Книга-тренинг, сертификаты и календари</li>
+            <li>Буклеты, письма и карточки</li>
+            <li>Файлы под требования типографии</li>
+          </ul>
+          <div class="kc-res">Вся полиграфия набора: <b>за 1 час</b></div>
+        </div>
+        <div class="kc-img"><img src="https://busurinas-pixel.github.io/agenty/assets/keys-nabor.jpg" alt="Полиграфия набора переговорщика" loading="lazy"></div>
+      </div>
+
+      <div class="card kcase">
+        <div>
           <div class="kc-tag">Мой курс</div>
           <h3>Онлайн-курс по ИИ-агентам</h3>
           <p>Агент придумал, собрал, смонтировал и выложил курс на ГетКурс. От меня — записи уроков в Зуме и решения.</p>
@@ -931,7 +948,7 @@
     <div class="sec-head"><div>
     <div class="kicker">Сколько это экономит</div>
     <h2 class="h2"><span class="acc">Месяцы работы</span> теперь занимают дни</h2>
-    </div><img class="sec-photo" src="https://busurinas-pixel.github.io/agenty/assets/cosmo-4.jpg" alt="София Бусурина в голографической капсуле" loading="lazy"></div>
+    </div><img class="sec-photo" src="https://busurinas-pixel.github.io/agenty/assets/cosmo-4.jpg" alt="София Бусурина с голографическим планшетом" loading="lazy"></div>
     <div class="stats four">
       <div class="card stat"><b class="acc">в 4 раза</b><span>меньше моя команда, а задач в 4 раза больше</span></div>
       <div class="card stat"><b class="acc">≈ 4 000 ₽</b><span>в месяц стоят все подписки</span></div>
@@ -958,15 +975,15 @@
       <div class="card sph">
         <div class="sph-who">Производство</div>
         <ul>
-          <li><b>ИИ-РОП</b> проверяет сделки и звонки в CRM</li>
           <li>Утром отчёт директору: продажи, заказы, отгрузки</li>
           <li>Поручения с планёрки с ответственными и сроками</li>
+          <li>Контроль сроков по заказам</li>
         </ul>
       </div>
       <div class="card sph">
         <div class="sph-who">Отдел продаж</div>
         <ul>
-          <li>Разбор звонков по скриптам</li>
+          <li><b>ИИ-РОП</b> проверяет сделки и звонки в CRM</li>
           <li>Коммерческие предложения и ответы клиентам</li>
           <li>План и факт по каждому менеджеру</li>
         </ul>
@@ -1119,7 +1136,7 @@
     <div class="card note sub-cost">
       <b>Ставлю то, с чем работаю сама:</b> проверенную мною систему агентов. Её работа стоит ежемесячно:
       <div class="cost-row">
-        <div class="cost"><b class="acc">2 000 ₽</b><span>в месяц, подписка на программу-ассистента</span></div>
+        <div class="cost"><b class="acc">2 000 ₽</b><span>в месяц, подписка на программу-ассистента, первые 2 недели бесплатно</span></div>
         <div class="plus">+</div>
         <div class="cost"><b class="acc">от $20</b><span>в месяц, платная подписка на любую нейросеть: Claude, ChatGPT или другую</span></div>
       </div>
@@ -1248,15 +1265,31 @@
     function upd() { top.classList.toggle('at-hero', logo.getBoundingClientRect().bottom > 74); }
     addEventListener('scroll', upd, { passive: true }); addEventListener('resize', upd); upd();
   })();
-  // Черновик: форма ещё не подключена. Подключить отправку заявок (Телеграм) перед запуском.
+  // Заявка: на странице в Тильде данные уходят через скрытую форму Тильды (в Телеграм), без ключей в коде
   document.getElementById('form').addEventListener('submit', function (e) {
     e.preventDefault();
     var f = e.target, msg = document.getElementById('form-msg');
-    if (!f.name.value.trim() || !f.contact.value.trim() || !f.agree.checked) {
-      msg.textContent = 'Заполните имя, контакт и отметьте согласие.';
-    } else {
-      msg.textContent = 'Черновик сайта: заявка пока никуда не отправляется.';
-    }
     msg.style.display = 'block';
+    if (!f.name.value.trim() || !f.contact.value.trim() || !f.agree.checked) {
+      msg.textContent = 'Заполните имя, контакт и отметьте согласие.'; return;
+    }
+    var ci = [].slice.call(document.querySelectorAll('input[name="contact"]')).filter(function (i) { return !i.closest('#form'); })[0];
+    var tf = ci && ci.closest('form');
+    if (!tf) { msg.textContent = 'Напишите мне в Телеграм: @sofi_busurina'; return; }
+    tf.querySelector('[name="Name"]').value = f.name.value.trim();
+    ci.value = f.contact.value.trim();
+    var tm = tf.querySelector('[name="message"]'); if (tm) tm.value = f.task.value.trim();
+    var btn = f.querySelector('button'); btn.disabled = true;
+    msg.textContent = 'Отправляю…';
+    tf.querySelector('[type="submit"]').click();
+    var t0 = Date.now(), iv = setInterval(function () {
+      var ok = tf.querySelector('.js-successbox'), err = tf.querySelector('.js-errorbox-all');
+      if (ok && getComputedStyle(ok).display !== 'none') {
+        clearInterval(iv); msg.textContent = 'Спасибо! Заявка у меня, напишу вам в ближайшее время.'; f.reset(); btn.disabled = false;
+      } else if ((err && getComputedStyle(err).display !== 'none') || Date.now() - t0 > 15000) {
+        clearInterval(iv); btn.disabled = false;
+        msg.textContent = 'Не получилось отправить. Напишите мне в Телеграм: @sofi_busurina';
+      }
+    }, 300);
   });
 </script>
