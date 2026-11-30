@@ -193,7 +193,7 @@
   .review p{color:var(--text-2);font-size:15.5px}
 
   /* ---------- вопросы ---------- */
-  .faq{margin-top:44px;display:grid;gap:14px;max-width:860px}
+  .faq{margin-top:44px;display:grid;gap:14px}
   .faq details{padding:0 28px}
   .faq summary{list-style:none;cursor:pointer;padding:24px 40px 24px 0;font-size:18px;font-weight:700;position:relative}
   .faq summary::-webkit-details-marker{display:none}
@@ -746,7 +746,7 @@
     <div>
       <div class="kicker">Обо мне</div>
       <h2 class="h2"><span class="acc">София</span> Бусурина</h2>
-      <p class="txt">Бренд-продюсер и продюсер самой крупной академии переговоров в России. Всё, что ставлю клиентам, сначала проверяю на своих запусках.</p>
+      <p class="txt">Бренд-продюсер крупной школы по переговорам в России. Уже год занимаюсь искусственным интеллектом и внедряю его в свою работу. Всё, что ставлю клиентам, сначала проверяю на своих запусках.</p>
       <div class="nums">
         <div class="card num"><b class="acc">50+</b><span>запусков онлайн-продуктов</span></div>
         <div class="card num"><b class="acc">15+</b><span>лет в предпринимательстве</span></div>
@@ -904,18 +904,17 @@
           <li>Подключение к CRM, отчёты утром и вечером в Телеграм</li>
           <li>30 дней поддержки в Телеграме</li>
           <li>Базовый курс в подарок</li>
-          <li class="guar-li"><b>Гарантия «Заработает»</b></li>
+          <li class="guar-li"><b>Настрою бесплатно, пока не заработает</b></li>
         </ul>
         <a class="btn" href="#oplata-3">Купить <span class="arr">→</span></a>
       </div>
     </div>
 
-    <!-- СОГЛАСОВАТЬ С СОФИЕЙ: условия гарантии -->
     <div class="card guarantee">
       <div class="g-seal">Гарантия</div>
       <div>
-        <h3>«Заработает»</h3>
-        <p>В начале пакета «под ключ» записываем, какие задачи берут на себя агенты. Если к концу 30 дней они этого не делают, я настраиваю бесплатно, пока не заработает.</p>
+        <h3>Настраиваю бесплатно, пока не заработает</h3>
+        <p>В начале пакета «под ключ» записываем, какие задачи берут на себя агенты. Если какая-то из них не работает так, как договорились, я донастраиваю агентов бесплатно столько, сколько нужно.</p>
       </div>
     </div>
 
@@ -950,7 +949,7 @@
       <details class="card"><summary>Когда будет первый результат?</summary>
         <p>В пакете «Агент за 2 часа» агент выполняет первую задачу прямо на встрече. В пакете «под ключ» отчёты и тексты начинают приходить сразу после настройки.</p></details>
       <details class="card"><summary>А если не получится?</summary>
-        <p>В пакете «под ключ» действует гарантия «Заработает». Если начали сами и застряли, напишите мне, подберём следующий шаг.</p></details>
+        <p>В пакете «под ключ» я настраиваю бесплатно, пока агенты не заработают. Если начали сами и застряли, напишите мне, подберём следующий шаг.</p></details>
       <details class="card"><summary>Можно встретиться лично?</summary>
         <p>Да, если вы в Санкт-Петербурге: два часа в пакете «Агент за 2 часа» можно провести у вас.</p></details>
     </div>
@@ -972,7 +971,7 @@
         <label>Имя<input type="text" name="name" required autocomplete="name"></label>
         <label>Телеграм или телефон<input type="text" name="contact" required></label>
         <label>Что хотите отдать агентам<textarea name="task" placeholder="Например: отчёты по продажам, рассылки, посты"></textarea></label>
-        <label class="agree"><input type="checkbox" name="agree" required> <span>Соглашаюсь на обработку персональных данных по <a href="#politika">политике конфиденциальности</a></span></label>
+        <label class="agree"><input type="checkbox" name="agree" required> <span>Соглашаюсь на обработку персональных данных по <a href="docs/soglasie.pdf" target="_blank">согласию</a> и <a href="docs/politika.pdf" target="_blank">политике конфиденциальности</a></span></label>
         <button class="btn" type="submit">Записаться <span class="arr">→</span></button>
         <div class="form-msg" id="form-msg"></div>
       </form>
@@ -981,7 +980,7 @@
 </section>
 
 <!-- ===== Подвал ===== -->
-<!-- ПОДСТАВИТЬ: ссылки на оферту и политику (ИНН и ОГРНИП взяты 30.11.2026 со страницы mk.topuniversitet.ru/system) -->
+<!-- Документы взяты 30.11.2026 с geniussale.ru (оферта: online.manageschool.ru/Oferta) -->
 <footer>
   <div class="wrap">
     <div class="row">
@@ -994,8 +993,9 @@
         <a href="https://dzen.ru/sofiabusurina">Дзен</a>
       </div>
       <div class="links">
-        <a href="#oferta">Договор-оферта</a>
-        <a href="#politika">Политика конфиденциальности</a>
+        <a href="docs/oferta.html" target="_blank">Договор оферты</a>
+        <a href="docs/politika.pdf" target="_blank">Политика обработки персональных данных</a>
+        <a href="docs/soglasie.pdf" target="_blank">Согласие на обработку персональных данных</a>
       </div>
     </div>
     <div class="legal">ИП Бусурина С. Г. · ИНН 781428737792 · ОГРНИП 315784700243059</div>
