@@ -495,6 +495,20 @@
   .month-stats{margin-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:16px 22px}
   .month-stats b{display:block;font-size:30px;font-weight:900;line-height:1}
   .month-stats span{display:block;margin-top:6px;font-size:14px;color:var(--text-2)}
+
+  /* программа курса */
+  .lessons{margin-top:40px;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  .lesson{overflow:hidden;padding:0}
+  .lesson img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+  .lesson-body{padding:22px 26px 26px}
+  .lesson h3{margin-top:8px;font-size:22px;font-weight:900;line-height:1.2;text-transform:uppercase}
+  .lesson p{margin-top:10px;font-size:15.5px;color:var(--text-2)}
+  @media (max-width:760px){.lessons{grid-template-columns:1fr}}
+
+  /* фото в заголовках разделов */
+  .sec-head{display:grid;grid-template-columns:1fr 260px;gap:40px;align-items:center}
+  .sec-photo{width:260px;height:300px;object-fit:cover;object-position:top;border-radius:22px;border:1px solid rgba(236,167,249,.35);box-shadow:0 0 40px rgba(156,36,252,.35)}
+  @media (max-width:760px){.sec-head{grid-template-columns:1fr}.sec-photo{width:100%;height:260px;margin-top:6px}}
 </style>
 <body>
 
@@ -581,9 +595,11 @@
 <!-- ===== 2. Три уровня ===== -->
 <section id="urovni">
   <div class="wrap">
+    <div class="sec-head"><div>
     <div class="kicker">Три уровня работы с нейросетью</div>
     <h2 class="h2"><span class="acc">На каком уровне</span> вы сейчас?</h2>
     <p class="lead">Большинство пользуется нейросетью на первом уровне. Вот чем они отличаются.</p>
+    </div><img class="sec-photo" src="assets/cosmo-1.jpg" alt="София Бусурина у голографического экрана" loading="lazy"></div>
     <div class="levels">
       <div class="card level">
         <div class="lv-n">1</div>
@@ -782,10 +798,11 @@
 <!-- ===== 6. Как это устроено ===== -->
 <section class="how" id="kak">
   <div class="wrap">
+    <div class="sec-head"><div>
     <div class="kicker">Как это устроено</div>
     <h2 class="h2"><span class="acc">Управляющий</span> и его команда</h2>
     <p class="lead">Вы пишете одному главному агенту. <b>Он сам решает, кому отдать задачу</b>, проверяет результат и возвращает слабое на доработку. Вам приходит готовое.</p>
-
+    </div><img class="sec-photo" src="assets/cosmo-2.jpg" alt="София Бусурина за рабочим столом будущего" loading="lazy"></div>
     <div class="scheme">
       <div class="card node me">
         <div class="role">Вы</div>
@@ -860,10 +877,12 @@
 <!-- ===== 7. Что это даёт ===== -->
 <section class="gains" id="plusy">
   <div class="wrap">
+    <div class="sec-head"><div>
     <div class="kicker">Сколько это экономит</div>
     <h2 class="h2"><span class="acc">Месяцы работы</span> теперь занимают дни</h2>
+    </div><img class="sec-photo" src="assets/cosmo-4.jpg" alt="София Бусурина в голографической капсуле" loading="lazy"></div>
     <div class="stats four">
-      <div class="card stat"><b class="acc">в 4 раза</b><span>меньше моя команда, а работы столько же</span></div>
+      <div class="card stat"><b class="acc">в 4 раза</b><span>меньше моя команда, а задач в 4 раза больше</span></div>
       <div class="card stat"><b class="acc">≈ 4 000 ₽</b><span>в месяц стоят все подписки</span></div>
       <div class="card stat"><b class="acc">24/7</b><span>без больничных, отпусков и выгорания</span></div>
       <div class="card stat"><b class="acc">IQ 130+</b><span>у лучших нейросетей по тестам: умнее 98% людей</span></div>
@@ -885,9 +904,11 @@
 <!-- ===== 8. С одной задачи ===== -->
 <section class="spheres" id="sfery">
   <div class="wrap">
+    <div class="sec-head"><div>
     <div class="kicker">С чего начать</div>
     <h2 class="h2"><span class="acc">Начнём</span> с одной задачи</h2>
     <p class="lead">Не всё сразу. Берём задачу, на которую у вас уходит больше всего времени, и отдаём её первому агенту. Когда он заработает, по той же схеме подключаем следующих.</p>
+    </div><img class="sec-photo" src="assets/cosmo-3.jpg" alt="София Бусурина в белом костюме" loading="lazy"></div>
     <div class="sph-grid">
       <div class="card sph">
         <div class="sph-who">Производство</div>
@@ -947,6 +968,49 @@
           <li>Данные компании нельзя передавать облачной нейросети</li>
           <li>Хотите просто посмотреть на нейросети из интереса</li>
         </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 10б. Программа курса ===== -->
+<section class="program" id="programma">
+  <div class="wrap">
+    <div class="kicker">Программа Базового курса</div>
+    <h2 class="h2"><span class="acc">4 урока:</span> от первого шага до помощника в Телеграме</h2>
+    <p class="lead">Уроки есть в каждом пакете. Смотрите в своём темпе и повторяйте за мной по ходу видео.</p>
+    <div class="lessons">
+      <div class="card lesson">
+        <img src="assets/urok-1.jpg" alt="Обложка: Ваш личный агент" loading="lazy">
+        <div class="lesson-body">
+          <div class="kc-tag">Урок 1 · 23 минуты</div>
+          <h3>Ваш личный агент</h3>
+          <p>Чем агент отличается от чата и из чего он состоит: мозг, руки и память. Как перенести историю старых чатов и как защищены пароли и данные.</p>
+        </div>
+      </div>
+      <div class="card lesson">
+        <img src="assets/urok-2.jpg" alt="Обложка: Руки агента: поручаем работу" loading="lazy">
+        <div class="lesson-body">
+          <div class="kc-tag">Урок 2 · 13 минут</div>
+          <h3>Руки агента: поручаем работу</h3>
+          <p>Задачи голосом, работа агента в браузере, с телефона через Телеграм и с любыми файлами. Как поправить результат, чтобы агент запомнил правку навсегда.</p>
+        </div>
+      </div>
+      <div class="card lesson">
+        <img src="assets/urok-3.jpg" alt="Обложка: Подключаем агента к вашей работе" loading="lazy">
+        <div class="lesson-body">
+          <div class="kc-tag">Урок 3 · 12 минут</div>
+          <h3>Подключаем агента к вашей работе</h3>
+          <p>Zoom, CRM, Google Диск и задачник одной фразой. Навыки, помощники-агенты и работа по расписанию: сводки и отчёты приходят сами.</p>
+        </div>
+      </div>
+      <div class="card lesson">
+        <img src="assets/urok-4.jpg" alt="Обложка: Собираем первого помощника" loading="lazy">
+        <div class="lesson-body">
+          <div class="kc-tag">Урок 4 · 7 минут</div>
+          <h3>Собираем первого помощника</h3>
+          <p>Итоговый проект: берём одну повторяющуюся задачу и собираем помощника, который сам присылает результат в Телеграм по расписанию.</p>
+        </div>
       </div>
     </div>
   </div>
