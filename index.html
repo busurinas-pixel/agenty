@@ -463,6 +463,14 @@
     .hero .photo{height:calc(100% - 8px);max-height:none;right:max(0px,calc((100vw - var(--wrap))/2 - 40px))}
     .hero .glow{top:0;height:100%}
   }
+
+  /* лента «Что агенты делают за вас» */
+  .tag-wall{background:var(--bg-deep);border-bottom:1px solid rgba(180,100,250,.14);padding:56px 0}
+  .tw-title{text-align:center}
+  .tw-list{margin-top:32px;display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+  .tw{padding:12px 22px;border-radius:999px;border:1px solid rgba(236,167,249,.28);background:rgba(28,24,40,.7);font-size:15px;font-weight:600;color:#D9D4E6;white-space:nowrap}
+  .tw.hi{border-color:transparent;background:linear-gradient(135deg,var(--violet-hi),var(--violet-lo));color:#fff;box-shadow:0 0 22px rgba(156,36,252,.35)}
+  @media (max-width:560px){.tag-wall{padding:42px 0}.tw{padding:9px 15px;font-size:13.5px;white-space:normal}}
 </style>
 <body>
 
@@ -509,6 +517,41 @@
     <span>2 недели бесплатно</span><span class="dot"></span>
     <span>Windows и Mac</span>
   </div></div>
+</section>
+
+<!-- ===== 1б. Что агенты делают за вас ===== -->
+<section class="tag-wall" id="chto-delayut">
+  <div class="wrap">
+    <h2 class="h2 tw-title">Что агенты делают <span class="acc">за вас</span></h2>
+    <div class="tw-list">
+      <span class="tw hi">Отчёты по продажам утром и вечером</span>
+      <span class="tw">Контроль менеджеров в CRM</span>
+      <span class="tw">Сводка задач голосом</span>
+      <span class="tw hi">Рассылки в почту и бот</span>
+      <span class="tw">Посты в Телеграм</span>
+      <span class="tw">Статьи в Дзен</span>
+      <span class="tw hi">Карусели</span>
+      <span class="tw">Сценарии и обложки рилс</span>
+      <span class="tw">Баннеры в едином стиле</span>
+      <span class="tw hi">Лендинги</span>
+      <span class="tw">Задачи со созвонов в Зуме</span>
+      <span class="tw">Конспекты встреч</span>
+      <span class="tw hi">Монтаж видеоуроков</span>
+      <span class="tw">Курс на ГетКурсе под ключ</span>
+      <span class="tw">Презентации и памятки</span>
+      <span class="tw hi">ИИ-тренажёры для учеников</span>
+      <span class="tw">Анализ конкурентов</span>
+      <span class="tw">Разбор воронки</span>
+      <span class="tw">Проверка запуска перед стартом</span>
+      <span class="tw">Лид-магниты</span>
+      <span class="tw hi">Тексты вашим голосом</span>
+      <span class="tw">Планировщик задач</span>
+      <span class="tw">Копии досок и данных</span>
+      <span class="tw">Документы и письма подрядчикам</span>
+      <span class="tw hi">Работа по расписанию</span>
+      <span class="tw">Подключение к вашим сервисам</span>
+    </div>
+  </div>
 </section>
 
 <!-- ===== 2. Три уровня ===== -->
@@ -654,11 +697,13 @@
         <div>
           <div class="kc-tag">Мой курс</div>
           <h3>Онлайн-курс по ИИ-агентам</h3>
-          <p>Агент собрал курс на ГетКурсе почти без моих рук.</p>
+          <p>Агент придумал, собрал, смонтировал и выложил курс на ГетКурс. От меня — записи уроков в Зуме и решения.</p>
           <ul>
-            <li>Смонтировал видеоуроки из записей Зума</li>
+            <li>Придумал структуру курса и каждого урока</li>
+            <li>Сделал презентации к урокам и больше 10 памяток в PDF</li>
+            <li>Смонтировал видео из записей Зума: вырезал паузы, поправил свет и цвет</li>
             <li>Сделал обложки, тайм-коды, конспекты и задания</li>
-            <li>Сам выложил уроки в ГетКурс и оформил страницу курса</li>
+            <li>Сам выложил уроки в ГетКурс, настроил анкету и открытие уроков после задания</li>
           </ul>
         </div>
         <div class="kc-img"><img src="assets/gal-kurs.jpg" alt="Баннер курса по ИИ-агентам" loading="lazy"></div>
