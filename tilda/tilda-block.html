@@ -127,6 +127,8 @@
 
   /* ---------- обо мне ---------- */
   body.sb-sending .t-form-success-popup,body.sb-sending .t-form-success-popup__overlay{display:none!important}
+  /* корзина Тильды: один тариф, количество не меняется */
+  .t706__product-plusminus{display:none!important}
   .about-grid{display:grid;grid-template-columns:420px minmax(0,1fr);gap:64px;align-items:center}
   @media (min-width:981px) and (max-width:1199px){.about-grid{grid-template-columns:330px minmax(0,1fr);gap:40px}.nums{gap:12px}.num{padding:18px 16px}}
   .about-photo{position:relative;border-radius:26px;overflow:hidden;border:1px solid var(--card-line);
@@ -1312,6 +1314,14 @@
 </footer>
 
 <script>
+/* Корзина Тильды: при выборе тарифа в ней остаётся только он */
+document.addEventListener('click',function(e){
+  var a=e.target.closest&&e.target.closest('a[href^="#order:"]');
+  if(!a||!window.tcart)return;
+  window.tcart.products=[];
+  if(typeof tcart__updateTotalProductsinCartObj==='function')tcart__updateTotalProductsinCartObj();
+  if(typeof tcart__saveLocalObj==='function')tcart__saveLocalObj();
+},true);
   // Подпись в шапке появляется, когда первый экран ушёл вверх
   (function () {
     var top = document.querySelector('.top'), logo = document.querySelector('.hero .logo');
